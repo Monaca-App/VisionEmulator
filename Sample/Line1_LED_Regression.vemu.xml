@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<VisionEmulatorConfig>
+  <Channel Name="Line1_LED_Regression" Mode="SyntheticHttpMjpeg" Preset="LedIndicatorPanel" BindAddress="127.0.0.1" Port="18080" Width="640" Height="480">
+    <Steps>
+      <Step Name="Step1_GreenOK" RelativeImagePath="ok\001_green.png" ExpectedLabel="OK" WorkValue="GREEN" />
+      <Step Name="Step2_RedNG" RelativeImagePath="ng\002_red.png" ExpectedLabel="NG" WorkValue="RED" />
+      <Step Name="Step3_OffNG" RelativeImagePath="ng\003_off.png" ExpectedLabel="NG" WorkValue="OFF" />
+    </Steps>
+  </Channel>
+</VisionEmulatorConfig>

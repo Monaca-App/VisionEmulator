@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 590" width="980" height="590">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .title { font-size: 13px; font-weight: 600; fill: #0f172a; }
+      .sec { font-size: 12px; font-weight: 700; fill: #1e293b; }
+      .menu { font-size: 12px; fill: #334155; }
+      .btn { font-size: 11px; font-weight: 600; fill: #1e293b; }
+      .th { font-size: 11px; font-weight: 700; fill: #334155; }
+      .td { font-size: 11px; fill: #0f172a; }
+      .muted { font-size: 11px; fill: #64748b; }
+    </style>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="980" height="590" fill="#eef2f6"/>
+  <rect x="14" y="12" width="952" height="566" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#sh)"/>
+
+  <!-- Title Bar -->
+  <path d="M22,12 H958 A8,8 0 0 1 966,20 V44 H14 V20 A8,8 0 0 1 22,12 Z" fill="#f1f5f9"/>
+  <line x1="14" y1="44" x2="966" y2="44" stroke="#cbd5e1"/>
+  <rect x="24" y="20" width="16" height="14" rx="3" fill="#4f46e5"/>
+  <circle cx="32" cy="27" r="4" fill="#ffffff"/>
+  <text x="48" y="32" class="f title">Monaca VisionEmulator — 仮想カメラ・映像生成 ＆ 光学異常注入エミュレータ  [正規版]</text>
+  <text x="900" y="32" class="f menu">—</text>
+  <rect x="920" y="22" width="10" height="10" fill="none" stroke="#475569" stroke-width="1.2"/>
+  <text x="944" y="32" class="f menu">✕</text>
+
+  <!-- Menu Bar (Monaca シリーズ共通「設定(S)」: 設定(S)... / 設定エラー履歴(H)...) -->
+  <rect x="15" y="45" width="950" height="24" fill="#ffffff"/>
+  <line x1="14" y1="69" x2="966" y2="69" stroke="#e2e8f0"/>
+  <text x="28" y="61" class="f menu">ファイル(F)</text>
+  <text x="98" y="61" class="f menu">チャネル(C)</text>
+  <text x="172" y="61" class="f menu">ツール(T)</text>
+  <text x="234" y="61" class="f menu">設定(S)</text>
+  <text x="288" y="61" class="f menu">ヘルプ(H)</text>
+  <text x="692" y="61" class="f" style="font-size:10px;fill:#64748b;">設定(S) ➔ 共通設定(言語切替) / 設定エラー履歴</text>
+
+  <!-- Toolbar (Monaca 統一 32×32 立体アイコン専用 + ホバーツールポップアップ) -->
+  <rect x="15" y="70" width="950" height="38" fill="#f8fafc"/>
+  <line x1="14" y1="108" x2="966" y2="108" stroke="#cbd5e1"/>
+  <!-- 編集グループ: 追加 / 編集 / 削除 -->
+  <rect x="24" y="74" width="30" height="30" rx="5" fill="#ecfdf5" stroke="#16a34a"/>
+  <path d="M39,82 V96 M32,89 H46" fill="none" stroke="#15803d" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="60" y="74" width="30" height="30" rx="5" fill="#eff6ff" stroke="#3b82f6"/>
+  <rect x="66" y="81" width="16" height="14" rx="2" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4"/>
+  <line x1="76" y1="96" x2="85" y2="87" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="96" y="74" width="30" height="30" rx="5" fill="#fef2f2" stroke="#ef4444"/>
+  <rect x="105" y="84" width="12" height="12" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.6"/>
+  <line x1="103" y1="84" x2="119" y2="84" stroke="#dc2626" stroke-width="1.8"/>
+  <line x1="134" y1="77" x2="134" y2="101" stroke="#cbd5e1"/>
+  <!-- 配信グループ: 全配信 / 全停止 -->
+  <rect x="142" y="74" width="30" height="30" rx="5" fill="#dcfce7" stroke="#22c55e"/>
+  <polygon points="151,82 165,89 151,96" fill="#16a34a"/>
+  <rect x="178" y="74" width="30" height="30" rx="5" fill="#fee2e2" stroke="#ef4444"/>
+  <rect x="187" y="83" width="12" height="12" rx="1.5" fill="#dc2626"/>
+  <line x1="216" y1="77" x2="216" y2="101" stroke="#cbd5e1"/>
+  <!-- 独立画面グループ: 映像比較モニター / 手動トリガ操作 / 精度ベンチマーク / 自動回帰パック -->
+  <rect x="224" y="74" width="30" height="30" rx="5" fill="#eef2ff" stroke="#4f46e5"/>
+  <path d="M230,92 L235,84 L240,93 L244,86 L248,90" fill="none" stroke="#4338ca" stroke-width="1.9" stroke-linecap="round"/>
+  <rect x="260" y="74" width="30" height="30" rx="5" fill="#f0fdf4" stroke="#16a34a"/>
+  <polygon points="276,81 269,89 275,89 272,97 281,88 276,88" fill="#f59e0b"/>
+  <rect x="296" y="74" width="30" height="30" rx="5" fill="#fefce8" stroke="#ca8a04"/>
+  <rect x="304" y="91" width="3.5" height="6" fill="#3b82f6"/>
+  <rect x="309.5" y="87" width="3.5" height="10" fill="#10b981"/>
+  <rect x="315" y="83" width="3.5" height="14" fill="#8b5cf6"/>
+  <rect x="332" y="74" width="30" height="30" rx="5" fill="#faf5ff" stroke="#9333ea"/>
+  <rect x="339" y="82" width="15" height="14" rx="1.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+  <path d="M342,89 L345.5,92.5 L351,86" fill="none" stroke="#16a34a" stroke-width="1.7"/>
+  <!-- ツールポップアップ案内 -->
+  <rect x="374" y="78" width="290" height="22" rx="4" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="382" y="93" class="f" style="font-size:10px;fill:#92400e;">32×32 立体アイコン専用（ホバーでツールポップアップ）</text>
+
+  <!-- Grid -->
+  <rect x="24" y="118" width="932" height="416" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="25" y="119" width="930" height="28" rx="5" fill="#f1f5f9"/>
+  <line x1="24" y1="147" x2="956" y2="147" stroke="#cbd5e1"/>
+  <text x="34" y="137" class="f th">有効</text>
+  <text x="70" y="137" class="f th">状態</text>
+  <text x="148" y="137" class="f th">チャネル名</text>
+  <text x="278" y="137" class="f th">動作モード</text>
+  <text x="396" y="137" class="f th">入力ソース</text>
+  <text x="532" y="137" class="f th">出力先 (Endpoint)</text>
+  <text x="678" y="137" class="f th">解像度 / FPS</text>
+  <text x="790" y="137" class="f th">異常注入</text>
+  <text x="886" y="137" class="f th">配信数</text>
+
+  <!-- Row 1 -->
+  <rect x="25" y="148" width="930" height="36" fill="#eef2ff"/>
+  <line x1="24" y1="184" x2="956" y2="184" stroke="#e2e8f0"/>
+  <rect x="40" y="159" width="13" height="13" rx="2" fill="#4f46e5"/>
+  <text x="43" y="170" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
+  <rect x="66" y="156" width="66" height="20" rx="10" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="77" y="170" class="f" style="font-size:10px;font-weight:700;fill:#15803d;">● 配信中</text>
+  <text x="148" y="170" class="mono td" style="font-weight:700;">Line1_LED_Cam</text>
+  <text x="278" y="170" class="f td">合成ワーク配信</text>
+  <text x="396" y="170" class="mono td">Synthetic(LED)</text>
+  <text x="532" y="170" class="mono td">HTTP :18080/mjpeg</text>
+  <text x="678" y="170" class="mono td">1280x720@15</text>
+  <rect x="786" y="156" width="84" height="20" rx="4" fill="#ffedd5" stroke="#f97316"/>
+  <text x="792" y="170" class="f" style="font-size:10px;font-weight:700;fill:#c2410c;">露出±20%/欠陥</text>
+  <text x="886" y="170" class="mono td">4,520</text>
+
+  <!-- Row 2 -->
+  <rect x="25" y="185" width="930" height="36" fill="#ffffff"/>
+  <line x1="24" y1="221" x2="956" y2="221" stroke="#e2e8f0"/>
+  <rect x="40" y="196" width="13" height="13" rx="2" fill="#4f46e5"/>
+  <text x="43" y="207" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
+  <rect x="66" y="193" width="66" height="20" rx="10" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="72" y="207" class="f" style="font-size:10px;font-weight:700;fill:#1d4ed8;">◎ トリガ待</text>
+  <text x="148" y="207" class="mono td" style="font-weight:700;">PCB_Inspect_1</text>
+  <text x="278" y="207" class="f td">トリガステップ</text>
+  <text x="396" y="207" class="mono td">Synthetic(PCB)</text>
+  <text x="532" y="207" class="mono td">Folder (out\cam1)</text>
+  <text x="678" y="207" class="mono td">1920x1080(Trg)</text>
+  <text x="790" y="207" class="f td" style="fill:#c2410c;font-weight:600;">シナリオ駆動</text>
+  <text x="886" y="207" class="mono td">128</text>
+
+  <!-- Row 3 -->
+  <rect x="25" y="222" width="930" height="36" fill="#f8fafc"/>
+  <line x1="24" y1="258" x2="956" y2="258" stroke="#e2e8f0"/>
+  <rect x="40" y="233" width="13" height="13" rx="2" fill="#4f46e5"/>
+  <text x="43" y="244" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
+  <rect x="66" y="230" width="66" height="20" rx="10" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="77" y="244" class="f" style="font-size:10px;font-weight:700;fill:#15803d;">● 配信中</text>
+  <text x="148" y="244" class="mono td" style="font-weight:700;">Meter_7Seg_Sim</text>
+  <text x="278" y="244" class="f td">NamedPipe配信</text>
+  <text x="396" y="244" class="mono td">Synthetic(7Seg)</text>
+  <text x="532" y="244" class="mono td">Pipe :VisionEmu_7S</text>
+  <text x="678" y="244" class="mono td">640x480@10</text>
+  <text x="790" y="244" class="f muted">OFF</text>
+  <text x="886" y="244" class="mono td">2,140</text>
+
+  <!-- Row 4 -->
+  <rect x="25" y="259" width="930" height="36" fill="#ffffff"/>
+  <line x1="24" y1="295" x2="956" y2="295" stroke="#e2e8f0"/>
+  <rect x="40" y="270" width="13" height="13" rx="2" fill="#ffffff" stroke="#94a3b8"/>
+  <rect x="66" y="267" width="66" height="20" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="84" y="281" class="f" style="font-size:10px;font-weight:600;fill:#64748b;">停止</text>
+  <text x="148" y="281" class="mono muted">UVC_FaultProxy</text>
+  <text x="278" y="281" class="f muted">実機カメラ中継</text>
+  <text x="396" y="281" class="mono muted">UVC (Device #0)</text>
+  <text x="532" y="281" class="mono muted">HTTP :18082/mjpeg</text>
+  <text x="678" y="281" class="mono muted">1280x720@30</text>
+  <text x="790" y="281" class="f muted">ぼけ / ノイズ</text>
+  <text x="886" y="281" class="mono muted">0</text>
+
+  <!-- Summary Footer inside Grid -->
+  <rect x="38" y="456" width="904" height="64" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="52" y="478" class="f sec">選択チャネル詳細: Line1_LED_Cam（HTTP MJPEG 仮想カメラ配信）</text>
+  <text x="52" y="498" class="mono muted">URL: http://127.0.0.1:18080/mjpeg   |   Snapshot: /snapshot.png   |   Trigger API: POST /api/trigger</text>
+  <text x="52" y="512" class="f muted">GDI+ Bitmap 管理: 即時 Dispose 正常   |   実測フレーム生成時間: 4.2ms   |   接続中クライアント: 2 (VisionAddIn, OpenCV)</text>
+
+  <!-- Status Bar -->
+  <rect x="15" y="544" width="950" height="33" rx="4" fill="#f1f5f9"/>
+  <line x1="14" y1="544" x2="966" y2="544" stroke="#cbd5e1"/>
+  <text x="28" y="564" class="f td">稼働カメラ: 3 / 4</text>
+  <text x="164" y="564" class="f td">総配信フレーム: 6,788</text>
+  <text x="330" y="564" class="f td" style="fill:#c2410c;">異常注入: 342回</text>
+  <text x="466" y="564" class="f td" style="fill:#15803d;">GDIハンドル: 正常</text>
+  <rect x="616" y="550" width="336" height="21" rx="4" fill="#dcfce7" stroke="#86efac"/>
+  <text x="628" y="564" class="f" style="font-size:11px;font-weight:700;fill:#15803d;">ライセンス: 正規版 (VisionEmulator + Color, Barcode, Inspect)</text>
+</svg>

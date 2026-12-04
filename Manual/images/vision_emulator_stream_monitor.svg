@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 590" width="980" height="590">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .title { font-size: 13px; font-weight: 600; fill: #0f172a; }
+      .sec { font-size: 12px; font-weight: 700; fill: #1e293b; }
+      .lbl { font-size: 11px; fill: #475569; }
+      .th { font-size: 11px; font-weight: 700; fill: #334155; }
+      .td { font-size: 11px; fill: #0f172a; }
+      .btn { font-size: 11px; font-weight: 600; fill: #1e293b; }
+    </style>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="980" height="590" fill="#eef2f6"/>
+  <rect x="14" y="12" width="952" height="566" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#sh)"/>
+
+  <!-- Title Bar -->
+  <path d="M22,12 H958 A8,8 0 0 1 966,20 V44 H14 V20 A8,8 0 0 1 22,12 Z" fill="#f1f5f9"/>
+  <line x1="14" y1="44" x2="966" y2="44" stroke="#cbd5e1"/>
+  <text x="28" y="32" class="f title">リアルタイム映像・異常注入比較モニター (VisionStreamMonitorForm) — Line1_LED_Cam</text>
+  <text x="944" y="32" class="f lbl">✕</text>
+
+  <!-- Toolbar -->
+  <rect x="15" y="45" width="950" height="36" fill="#f8fafc"/>
+  <line x1="14" y1="81" x2="966" y2="81" stroke="#cbd5e1"/>
+  <text x="26" y="67" class="f lbl">チャネル:</text>
+  <rect x="82" y="51" width="150" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="90" y="67" class="mono td">Line1_LED_Cam ▾</text>
+  <rect x="242" y="51" width="96" height="24" rx="4" fill="#eef2ff" stroke="#6366f1"/>
+  <text x="252" y="67" class="f btn" style="fill:#3730a3;">✓ ROI枠表示</text>
+  <rect x="346" y="51" width="106" height="24" rx="4" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="356" y="67" class="f btn" style="fill:#15803d;">✓ 判定重畳 ON</text>
+  <rect x="746" y="51" width="84" height="24" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="758" y="67" class="f btn">⏸ 一時停止</text>
+  <rect x="838" y="51" width="114" height="24" rx="4" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="848" y="67" class="f btn" style="fill:#1d4ed8;">📷 PNG保存</text>
+
+  <!-- Left Preview: Before (Original Clean Frame) -->
+  <rect x="24" y="90" width="458" height="260" rx="6" fill="#0f172a" stroke="#cbd5e1"/>
+  <rect x="24" y="90" width="458" height="26" rx="5" fill="#1e293b"/>
+  <text x="36" y="107" class="f" style="font-size:11px;font-weight:700;fill:#e2e8f0;">元フレーム（異常注入前 / Ground Truth: OK）</text>
+  <!-- Simulated PCB + LEDs Clean -->
+  <rect x="74" y="136" width="358" height="190" rx="8" fill="#14532d" stroke="#22c55e" stroke-width="1.5"/>
+  <circle cx="144" cy="196" r="20" fill="#22c55e" stroke="#bbf7d0" stroke-width="2"/>
+  <text x="128" y="234" class="mono" style="font-size:11px;fill:#dcfce7;">LED1:GRN</text>
+  <circle cx="253" cy="196" r="20" fill="#ef4444" stroke="#fecaca" stroke-width="2"/>
+  <text x="237" y="234" class="mono" style="font-size:11px;fill:#fee2e2;">LED2:RED</text>
+  <rect x="318" y="168" width="86" height="58" rx="4" fill="#020617" stroke="#64748b"/>
+  <text x="330" y="206" class="mono" style="font-size:22px;font-weight:700;fill:#38bdf8;">12.34</text>
+  <text x="34" y="340" class="mono" style="font-size:10px;fill:#94a3b8;">2026-12-03 08:05:12.410 | 1280x720 | Seq#4520</text>
+
+  <!-- Right Preview: After (Fault Injected + ROI + Annotation) -->
+  <rect x="498" y="90" width="458" height="260" rx="6" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5"/>
+  <rect x="498" y="90" width="458" height="26" rx="5" fill="#312e81"/>
+  <text x="510" y="107" class="f" style="font-size:11px;font-weight:700;fill:#ffffff;">配信フレーム（異常注入後: 露出+25% / LED1消灯欠陥 / ズレ+3px）</text>
+  <!-- Simulated Shifted PCB + Faulted LED1 OFF + ROI boxes -->
+  <rect x="554" y="140" width="358" height="190" rx="8" fill="#166534" stroke="#86efac" stroke-width="1.5"/>
+  <circle cx="624" cy="200" r="20" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="594" y="170" width="60" height="60" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="5,3"/>
+  <rect x="594" y="150" width="82" height="18" rx="2" fill="#ef4444"/>
+  <text x="598" y="163" class="mono" style="font-size:10px;font-weight:700;fill:#ffffff;">NG:OFF(0.4%)</text>
+  <circle cx="733" cy="200" r="20" fill="#f87171" stroke="#fecaca" stroke-width="2"/>
+  <rect x="703" y="170" width="60" height="60" fill="none" stroke="#22c55e" stroke-width="2"/>
+  <rect x="703" y="150" width="84" height="18" rx="2" fill="#16a34a"/>
+  <text x="707" y="163" class="mono" style="font-size:10px;font-weight:700;fill:#ffffff;">OK:RED(46%)</text>
+  <rect x="798" y="172" width="86" height="58" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <text x="810" y="210" class="mono" style="font-size:22px;font-weight:700;fill:#7dd3fc;">12.34</text>
+  <text x="508" y="340" class="mono" style="font-size:10px;fill:#c7d2fe;">FAULT: Exposure(+25) + Defect(LED1_OFF) | Eval: NG (TP一致)</text>
+
+  <!-- Bottom Grid: Frame History (7 columns) -->
+  <rect x="24" y="362" width="932" height="202" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="25" y="363" width="930" height="26" rx="5" fill="#f1f5f9"/>
+  <line x1="24" y1="389" x2="956" y2="389" stroke="#cbd5e1"/>
+  <text x="34" y="380" class="f th">時刻</text>
+  <text x="118" y="380" class="f th">Seq#</text>
+  <text x="172" y="380" class="f th">チャネル</text>
+  <text x="292" y="380" class="f th">ソース / ステップ</text>
+  <text x="456" y="380" class="f th">注入異常</text>
+  <text x="668" y="380" class="f th">期待ラベル</text>
+  <text x="762" y="380" class="f th">実測判定 / 所要</text>
+
+  <rect x="25" y="390" width="930" height="28" fill="#ffedd5"/>
+  <text x="34" y="408" class="mono td">08:05:12.410</text>
+  <text x="118" y="408" class="mono td">#4520</text>
+  <text x="172" y="408" class="mono td">Line1_LED_Cam</text>
+  <text x="292" y="408" class="f td">Step2: LED1消灯異常</text>
+  <text x="456" y="408" class="mono td" style="fill:#c2410c;">Exposure(+25)+LED1_OFF</text>
+  <text x="668" y="408" class="mono td" style="font-weight:700;">NG</text>
+  <text x="762" y="408" class="mono td" style="fill:#15803d;font-weight:700;">NG (TP一致) / 11ms</text>
+
+  <rect x="25" y="418" width="930" height="28" fill="#f0fdf4"/>
+  <text x="34" y="436" class="mono td">08:05:12.343</text>
+  <text x="118" y="436" class="mono td">#4519</text>
+  <text x="172" y="436" class="mono td">Line1_LED_Cam</text>
+  <text x="292" y="436" class="f td">Step1: 良品通常ワーク</text>
+  <text x="456" y="436" class="mono td">Exposure(+12)</text>
+  <text x="668" y="436" class="mono td" style="font-weight:700;">OK</text>
+  <text x="762" y="436" class="mono td" style="fill:#15803d;font-weight:700;">OK (TN一致) / 10ms</text>
+
+  <rect x="25" y="446" width="930" height="28" fill="#fee2e2"/>
+  <text x="34" y="464" class="mono td">08:05:12.276</text>
+  <text x="118" y="464" class="mono td">#4518</text>
+  <text x="172" y="464" class="mono td">Line1_LED_Cam</text>
+  <text x="292" y="464" class="f td">Step3: 強露出境界テスト</text>
+  <text x="456" y="464" class="mono td" style="fill:#b91c1c;">Exposure(+70)+Blur(4)</text>
+  <text x="668" y="464" class="mono td" style="font-weight:700;">OK</text>
+  <text x="762" y="464" class="mono td" style="fill:#b91c1c;font-weight:700;">NG (FP過検出) / 13ms</text>
+</svg>

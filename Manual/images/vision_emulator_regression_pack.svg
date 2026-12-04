@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 590" width="980" height="590">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .title { font-size: 13px; font-weight: 600; fill: #0f172a; }
+      .sec { font-size: 12px; font-weight: 700; fill: #1e293b; }
+      .lbl { font-size: 11px; fill: #475569; }
+      .val { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .btn { font-size: 11px; font-weight: 600; fill: #1e293b; }
+    </style>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="980" height="590" fill="#eef2f6"/>
+  <rect x="14" y="12" width="952" height="566" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#sh)"/>
+
+  <!-- Title Bar -->
+  <path d="M22,12 H958 A8,8 0 0 1 966,20 V44 H14 V20 A8,8 0 0 1 22,12 Z" fill="#f1f5f9"/>
+  <line x1="14" y1="44" x2="966" y2="44" stroke="#cbd5e1"/>
+  <text x="28" y="32" class="f title">自動回帰テストセット生成 (AutoRegressionPackForm) — 実機画像・判定ログ取込</text>
+  <text x="944" y="32" class="f lbl">✕</text>
+
+  <!-- Step 1: Source Inputs -->
+  <rect x="24" y="56" width="932" height="104" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="78" class="f sec">Step 1: 本番ライン採取フォルダ ＆ VisionAddIn 判定ログ CSV を指定</text>
+  <text x="38" y="106" class="f lbl">画像フォルダ:</text>
+  <rect x="128" y="90" width="530" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="138" y="106" class="mono val">.\capture_archive\20261203_line1\  (PNG 500枚検出)</text>
+  <rect x="666" y="90" width="96" height="24" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="680" y="106" class="f btn">📂 フォルダ選択</text>
+
+  <text x="38" y="138" class="f lbl">判定ログ CSV:</text>
+  <rect x="128" y="122" width="530" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="138" y="138" class="mono val">.\capture_archive\20261203_line1\vision_results.csv</text>
+  <rect x="666" y="122" width="96" height="24" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="684" y="138" class="f btn">📂 CSV選択</text>
+  <rect x="772" y="106" width="168" height="32" rx="5" fill="#4f46e5"/>
+  <text x="790" y="126" class="f" style="font-size:11px;font-weight:700;fill:#ffffff;">✨ 自動紐付け・解析</text>
+
+  <!-- Step 2: Matched Dataset Preview -->
+  <rect x="24" y="172" width="932" height="344" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="25" y="173" width="930" height="28" rx="5" fill="#f1f5f9"/>
+  <text x="38" y="191" class="f sec">Step 2: 自動抽出された正解ラベル付き回帰テストセット（OK: 400件 / NG: 100件 / 未紐付け: 0件）</text>
+  <line x1="24" y1="201" x2="956" y2="201" stroke="#cbd5e1"/>
+
+  <text x="38" y="222" class="f sec">含める</text>
+  <text x="96" y="222" class="f sec">相対画像パス</text>
+  <text x="366" y="222" class="f sec">対象 ROI</text>
+  <text x="488" y="222" class="f sec">期待ラベル (Ground Truth)</text>
+  <text x="684" y="222" class="f sec">カテゴリ / メモ</text>
+  <line x1="24" y1="230" x2="956" y2="230" stroke="#e2e8f0"/>
+
+  <rect x="25" y="231" width="930" height="30" fill="#f0fdf4"/>
+  <text x="48" y="250" class="f val">☑</text>
+  <text x="96" y="250" class="mono val">ok\20261203_080101_001.png</text>
+  <text x="366" y="250" class="mono val">LED1_ROI</text>
+  <text x="488" y="250" class="mono val" style="fill:#15803d;">OK:GREEN</text>
+  <text x="684" y="250" class="f lbl">良品通常サンプル</text>
+
+  <rect x="25" y="261" width="930" height="30" fill="#fee2e2"/>
+  <text x="48" y="280" class="f val">☑</text>
+  <text x="96" y="280" class="mono val">ng\20261203_080412_042.png</text>
+  <text x="366" y="280" class="mono val">LED1_ROI</text>
+  <text x="488" y="280" class="mono val" style="fill:#b91c1c;">NG:OFF</text>
+  <text x="684" y="280" class="f lbl">現場NG採取 (LED不点灯)</text>
+
+  <rect x="25" y="291" width="930" height="30" fill="#fee2e2"/>
+  <text x="48" y="310" class="f val">☑</text>
+  <text x="96" y="310" class="mono val">ng\20261203_081205_099.png</text>
+  <text x="366" y="310" class="mono val">PCB_C12_ROI</text>
+  <text x="488" y="310" class="mono val" style="fill:#b91c1c;">NG:MISSING</text>
+  <text x="684" y="310" class="f lbl">現場NG採取 (部品C12欠品)</text>
+
+  <rect x="25" y="321" width="930" height="30" fill="#f0fdf4"/>
+  <text x="48" y="340" class="f val">☑</text>
+  <text x="96" y="340" class="mono val">ok\20261203_081533_120.png</text>
+  <text x="366" y="340" class="mono val">METER_7SEG</text>
+  <text x="488" y="340" class="mono val" style="fill:#15803d;">12.34</text>
+  <text x="684" y="340" class="f lbl">7セグ読取正解値</text>
+
+  <rect x="38" y="456" width="904" height="46" rx="4" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="52" y="484" class="f lbl">☑ すべての画像パスを相対パスで記録（PC間移動・Git管理対応）   |   ☑ XML XXE防止スキーマ準拠で出力</text>
+
+  <!-- Footer -->
+  <rect x="610" y="532" width="166" height="30" rx="4" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="626" y="551" class="f btn" style="fill:#1d4ed8;">💾 *.vemu.xml へ保存</text>
+  <rect x="786" y="532" width="170" height="30" rx="4" fill="#4f46e5"/>
+  <text x="800" y="551" class="f" style="font-size:11px;font-weight:700;fill:#ffffff;">▶ 回帰チャネル即時登録</text>
+</svg>

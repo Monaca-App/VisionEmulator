@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 590" width="980" height="590">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .title { font-size: 13px; font-weight: 600; fill: #0f172a; }
+      .sec { font-size: 12px; font-weight: 700; fill: #1e293b; }
+      .lbl { font-size: 11px; fill: #475569; }
+      .val { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .btn { font-size: 11px; font-weight: 600; fill: #1e293b; }
+    </style>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="980" height="590" fill="#eef2f6"/>
+  <rect x="14" y="12" width="952" height="566" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#sh)"/>
+
+  <!-- Title Bar -->
+  <path d="M22,12 H958 A8,8 0 0 1 966,20 V44 H14 V20 A8,8 0 0 1 22,12 Z" fill="#f1f5f9"/>
+  <line x1="14" y1="44" x2="966" y2="44" stroke="#cbd5e1"/>
+  <text x="28" y="32" class="f title">検査精度ベンチマーク・混同行列評価 (VisionBenchmarkForm) — VisionAnalysis.Color</text>
+  <text x="944" y="32" class="f lbl">✕</text>
+
+  <!-- Control Bar -->
+  <rect x="24" y="54" width="932" height="42" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="79" class="f lbl">評価対象パック:</text>
+  <rect x="128" y="63" width="236" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="138" y="79" class="mono val">line1_regression_500.vemu.xml</text>
+  <text x="378" y="79" class="f lbl">拡張アドオン:</text>
+  <rect x="454" y="63" width="180" height="24" rx="4" fill="#ffffff" stroke="#4f46e5"/>
+  <text x="464" y="79" class="mono val" style="fill:#3730a3;">VisionAnalysis.Color ▾</text>
+  <rect x="646" y="63" width="124" height="24" rx="4" fill="#4f46e5"/>
+  <text x="664" y="79" class="f" style="font-size:11px;font-weight:700;fill:#ffffff;">▶ 一括評価実行</text>
+  <rect x="780" y="63" width="164" height="24" rx="4" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="794" y="79" class="f btn" style="fill:#1d4ed8;">📄 CSV/HTMLレポート出力</text>
+
+  <!-- KPI Cards -->
+  <rect x="24" y="108" width="222" height="76" rx="6" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="38" y="130" class="f lbl" style="fill:#166534;">不良見逃し率 (Escape Rate)</text>
+  <text x="38" y="166" class="mono" style="font-size:28px;font-weight:700;fill:#15803d;">0.00 %</text>
+  <text x="150" y="164" class="f val" style="fill:#15803d;">(FN = 0 / PASS)</text>
+
+  <rect x="260" y="108" width="222" height="76" rx="6" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="274" y="130" class="f lbl" style="fill:#1e40af;">総合正解率 (Accuracy)</text>
+  <text x="274" y="166" class="mono" style="font-size:28px;font-weight:700;fill:#1d4ed8;">99.40 %</text>
+  <text x="404" y="164" class="f lbl">(497/500)</text>
+
+  <rect x="496" y="108" width="222" height="76" rx="6" fill="#fefce8" stroke="#ca8a04"/>
+  <text x="510" y="130" class="f lbl" style="fill:#854d0e;">良品過検出 (False Positive)</text>
+  <text x="510" y="166" class="mono" style="font-size:28px;font-weight:700;fill:#a16207;">0.60 %</text>
+  <text x="630" y="164" class="f lbl">(FP = 3件)</text>
+
+  <rect x="732" y="108" width="224" height="76" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="746" y="130" class="f lbl">平均処理時間 / P95</text>
+  <text x="746" y="166" class="mono" style="font-size:24px;font-weight:700;fill:#0f172a;">11.4 / 16.2 ms</text>
+
+  <!-- Left: 2x2 Confusion Matrix -->
+  <rect x="24" y="198" width="456" height="366" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="25" y="199" width="454" height="28" rx="5" fill="#f1f5f9"/>
+  <text x="38" y="217" class="f sec">混同行列（Confusion Matrix: 500 ワーク評価）</text>
+  <line x1="24" y1="227" x2="480" y2="227" stroke="#cbd5e1"/>
+
+  <text x="174" y="256" class="f sec">実測: NG (不良検出)</text>
+  <text x="334" y="256" class="f sec">実測: OK (良品判定)</text>
+  <text x="42" y="330" class="f sec">正解:</text>
+  <text x="42" y="348" class="f sec">NG (不良)</text>
+  <text x="42" y="454" class="f sec">正解:</text>
+  <text x="42" y="472" class="f sec">OK (良品)</text>
+
+  <rect x="148" y="272" width="152" height="118" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="166" y="302" class="f val" style="fill:#166534;">TP (正検出)</text>
+  <text x="192" y="352" class="mono" style="font-size:32px;font-weight:700;fill:#15803d;">100</text>
+
+  <rect x="310" y="272" width="152" height="118" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="328" y="302" class="f val" style="fill:#64748b;">FN (見逃し)</text>
+  <text x="372" y="352" class="mono" style="font-size:32px;font-weight:700;fill:#15803d;">0</text>
+
+  <rect x="148" y="400" width="152" height="118" rx="6" fill="#fefce8" stroke="#eab308"/>
+  <text x="166" y="430" class="f val" style="fill:#854d0e;">FP (過検出)</text>
+  <text x="212" y="480" class="mono" style="font-size:32px;font-weight:700;fill:#a16207;">3</text>
+
+  <rect x="310" y="400" width="152" height="118" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="328" y="430" class="f val" style="fill:#166534;">TN (正良品)</text>
+  <text x="352" y="480" class="mono" style="font-size:32px;font-weight:700;fill:#15803d;">397</text>
+
+  <!-- Right: Mismatch Breakdown -->
+  <rect x="492" y="198" width="464" height="366" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="493" y="199" width="462" height="28" rx="5" fill="#f1f5f9"/>
+  <text x="506" y="217" class="f sec">不一致フレーム一覧（FP 過検出 3件 / FN 見逃し 0件）</text>
+  <line x1="492" y1="227" x2="956" y2="227" stroke="#cbd5e1"/>
+  <rect x="504" y="240" width="440" height="58" rx="4" fill="#fefce8" stroke="#fde047"/>
+  <text x="516" y="260" class="mono val">#0142  img_exp70_01.png  [正解: OK → 実測: NG (FP)]</text>
+  <text x="516" y="280" class="mono lbl">原因: 露出+70% による白飛び（HSV彩度低下: 12.1% &lt; 閾値15%）</text>
+  <rect x="504" y="308" width="440" height="58" rx="4" fill="#fefce8" stroke="#fde047"/>
+  <text x="516" y="328" class="mono val">#0289  img_exp70_02.png  [正解: OK → 実測: NG (FP)]</text>
+  <text x="516" y="348" class="mono lbl">原因: 露出+70% + Blur(4)（HSV占有率: 13.4% &lt; 閾値15%）</text>
+  <rect x="504" y="376" width="440" height="58" rx="4" fill="#fefce8" stroke="#fde047"/>
+  <text x="516" y="396" class="mono val">#0411  img_shift8_01.png [正解: OK → 実測: NG (FP)]</text>
+  <text x="516" y="416" class="mono lbl">原因: ワーク位置ズレ +8px（ROI端欠け）</text>
+  <rect x="504" y="492" width="440" height="56" rx="4" fill="#eef2ff" stroke="#a5b4fc"/>
+  <text x="516" y="514" class="f sec" style="fill:#3730a3;">CI ゲート判定: PASS（見逃し率 0.00% &lt;= 許容 0.00%）</text>
+  <text x="516" y="534" class="mono lbl">CLI 再現: VisionEmulator.exe benchmark --pack line1_regression_500.vemu.xml</text>
+</svg>

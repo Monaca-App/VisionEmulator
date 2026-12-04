@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<VisionEmulatorConfig>
+  <Channel Name="Meter_7Seg_Regression" Mode="TriggerStepSequence" Preset="SevenSegMeter" BindAddress="127.0.0.1" Port="18081" Width="640" Height="480">
+    <Steps>
+      <Step Name="Step1_Nominal" RelativeImagePath="ok\001_1234.png" ExpectedLabel="OK" WorkValue="12.34" />
+      <Step Name="Step2_OverLimit" RelativeImagePath="ng\002_9999.png" ExpectedLabel="NG" WorkValue="99.99" />
+    </Steps>
+  </Channel>
+</VisionEmulatorConfig>

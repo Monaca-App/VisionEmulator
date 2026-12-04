@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 590" width="980" height="590">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .title { font-size: 13px; font-weight: 600; fill: #0f172a; }
+      .sec { font-size: 12px; font-weight: 700; fill: #1e293b; }
+      .lbl { font-size: 11px; fill: #475569; }
+      .val { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .btn { font-size: 11px; font-weight: 600; fill: #1e293b; }
+    </style>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="980" height="590" fill="#eef2f6"/>
+  <rect x="14" y="12" width="952" height="566" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#sh)"/>
+
+  <!-- Title Bar -->
+  <path d="M22,12 H958 A8,8 0 0 1 966,20 V44 H14 V20 A8,8 0 0 1 22,12 Z" fill="#f1f5f9"/>
+  <line x1="14" y1="44" x2="966" y2="44" stroke="#cbd5e1"/>
+  <text x="28" y="32" class="f title">手動トリガ・ライブワーク操作パネル (VisionManualTriggerForm) — Line1_LED_Cam</text>
+  <text x="944" y="32" class="f lbl">✕</text>
+
+  <!-- Top Trigger Control -->
+  <rect x="24" y="56" width="932" height="62" rx="6" fill="#eef2ff" stroke="#818cf8"/>
+  <rect x="38" y="68" width="186" height="36" rx="6" fill="#4f46e5"/>
+  <text x="58" y="91" class="f" style="font-size:13px;font-weight:700;fill:#ffffff;">⚡ 次フレーム送出 (Space)</text>
+  <rect x="236" y="68" width="136" height="36" rx="6" fill="#ffffff" stroke="#6366f1"/>
+  <text x="252" y="91" class="f btn" style="fill:#3730a3;">⏮ シナリオ先頭へ</text>
+  <rect x="384" y="68" width="120" height="36" rx="6" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="404" y="91" class="f btn" style="fill:#15803d;">✓ 即座に良品化</text>
+  <rect x="514" y="68" width="128" height="36" rx="6" fill="#fee2e2" stroke="#ef4444"/>
+  <text x="530" y="91" class="f btn" style="fill:#b91c1c;">✕ 即座にNG注入</text>
+  <text x="668" y="84" class="f sec">現在ステップ: 2 / 8 (LED1消灯)</text>
+  <text x="668" y="102" class="mono lbl">期待ラベル: NG  |  累計送出: 128枚</text>
+
+  <!-- Left: Optical Fault Live Sliders -->
+  <rect x="24" y="130" width="460" height="316" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="152" class="f sec">ライブ光学異常スライダー（配信中に即時反映）</text>
+  <line x1="24" y1="162" x2="484" y2="162" stroke="#e2e8f0"/>
+
+  <text x="40" y="190" class="f val">露出オフセット (Exposure): +25</text>
+  <rect x="40" y="200" width="416" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="248" y="200" width="84" height="8" rx="4" fill="#4f46e5"/>
+  <circle cx="332" cy="204" r="8" fill="#4f46e5"/>
+
+  <text x="40" y="242" class="f val">フォーカスぼけ (Gaussian Blur): 2 px</text>
+  <rect x="40" y="252" width="416" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="40" y="252" width="90" height="8" rx="4" fill="#0d9488"/>
+  <circle cx="130" cy="256" r="8" fill="#0d9488"/>
+
+  <text x="40" y="294" class="f val">位置ズレ X / Y (Geometric Shift): +3 px / -1 px</text>
+  <rect x="40" y="304" width="416" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="248" y="304" width="52" height="8" rx="4" fill="#f97316"/>
+  <circle cx="300" cy="308" r="8" fill="#f97316"/>
+
+  <text x="40" y="346" class="f val">センサーノイズ強度 (Noise): 8 %</text>
+  <rect x="40" y="356" width="416" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="40" y="356" width="60" height="8" rx="4" fill="#6366f1"/>
+  <circle cx="100" cy="360" r="8" fill="#6366f1"/>
+
+  <rect x="40" y="396" width="160" height="28" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="58" y="414" class="f btn">↺ すべて標準値へ戻す</text>
+
+  <!-- Right: Synthetic Work Live Controls -->
+  <rect x="496" y="130" width="460" height="316" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="510" y="152" class="f sec">合成ワーク状態ライブ変更（LED / 7セグ / QR / 欠品）</text>
+  <line x1="496" y1="162" x2="956" y2="162" stroke="#e2e8f0"/>
+
+  <text x="512" y="190" class="f lbl">LED1 状態:</text>
+  <rect x="590" y="174" width="62" height="24" rx="4" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="606" y="190" class="f btn" style="fill:#15803d;">GREEN</text>
+  <rect x="658" y="174" width="52" height="24" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="672" y="190" class="f btn">RED</text>
+  <rect x="716" y="174" width="62" height="24" rx="4" fill="#334155"/>
+  <text x="734" y="190" class="f" style="font-size:11px;font-weight:700;fill:#ffffff;">OFF</text>
+  <rect x="784" y="174" width="84" height="24" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="794" y="190" class="f btn">点滅(500ms)</text>
+
+  <text x="512" y="234" class="f lbl">7セグ表示値:</text>
+  <rect x="590" y="218" width="140" height="26" rx="4" fill="#ffffff" stroke="#4f46e5"/>
+  <text x="602" y="236" class="mono val" style="font-size:14px;">12.34</text>
+  <rect x="738" y="218" width="90" height="26" rx="4" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="752" y="235" class="f btn" style="fill:#1d4ed8;">＋0.10 加算</text>
+
+  <text x="512" y="278" class="f lbl">QRコード文字列:</text>
+  <rect x="612" y="262" width="230" height="26" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="622" y="279" class="mono val">LOT202612-SN0128</text>
+  <rect x="848" y="262" width="88" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="862" y="279" class="f btn">連番 +1</text>
+
+  <text x="512" y="324" class="f val">☑ 擬似欠陥: 部品 C12 欠品マスクを適用</text>
+  <text x="512" y="352" class="f val">☐ 擬似欠陥: 異物スポット (直径 12px) を重畳</text>
+  <text x="512" y="380" class="f val">☐ 擬似欠陥: 印字掠れ（OCR難読化）</text>
+
+  <!-- F1-F8 Quick Work Slots -->
+  <rect x="24" y="460" width="932" height="104" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="38" y="482" class="f sec">F1 〜 F8 クイックワーク切替スロット（ワンキーで異常パターン切替）</text>
+  <rect x="38" y="494" width="106" height="54" rx="5" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="48" y="516" class="f val" style="fill:#15803d;">F1: 良品標準</text>
+  <text x="48" y="534" class="mono lbl">Expected: OK</text>
+  <rect x="152" y="494" width="106" height="54" rx="5" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
+  <text x="162" y="516" class="f val" style="fill:#b91c1c;">F2: LED1消灯</text>
+  <text x="162" y="534" class="mono lbl">Expected: NG</text>
+  <rect x="266" y="494" width="106" height="54" rx="5" fill="#ffedd5" stroke="#f97316"/>
+  <text x="276" y="516" class="f val" style="fill:#c2410c;">F3: 露出+50%</text>
+  <text x="276" y="534" class="mono lbl">Expected: OK</text>
+  <rect x="380" y="494" width="106" height="54" rx="5" fill="#fee2e2" stroke="#ef4444"/>
+  <text x="390" y="516" class="f val" style="fill:#b91c1c;">F4: 部品欠品</text>
+  <text x="390" y="534" class="mono lbl">Expected: NG</text>
+  <rect x="494" y="494" width="106" height="54" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="504" y="516" class="f val">F5: ピンボケ</text>
+  <text x="504" y="534" class="mono lbl">Blur: 5px</text>
+  <rect x="608" y="494" width="106" height="54" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="618" y="516" class="f val">F6: 位置ズレ</text>
+  <text x="618" y="534" class="mono lbl">Shift: ±8px</text>
+  <rect x="722" y="494" width="106" height="54" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="732" y="516" class="f val">F7: 7Seg異常</text>
+  <text x="732" y="534" class="mono lbl">Val: 99.99</text>
+  <rect x="836" y="494" width="106" height="54" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="846" y="516" class="f val">F8: カメラ瞬断</text>
+  <text x="846" y="534" class="mono lbl">DropFrame</text>
+</svg>
