@@ -103,6 +103,10 @@
   <text x="68" y="482" class="mono lbl">VisionAddIn 接続例: Cam_Open("HTTP:http://127.0.0.1:18080/snapshot.png")  /  Python: cv2.VideoCapture("http://127.0.0.1:18080/mjpeg")</text>
 
   <!-- Footer -->
+  <text x="40" y="556" class="f lbl" style="font-weight:700;">拡張機能タブ:</text>
+  <rect x="128" y="538" width="260" height="28" rx="4" fill="#ffffff" stroke="#4f46e5"/>
+  <text x="138" y="556" class="f val">AI — ONNX 外観 AI 推論 (選択1件のみ表示)</text>
+  <text x="374" y="556" class="f lbl">▼</text>
   <rect x="760" y="538" width="92" height="28" rx="4" fill="#4f46e5"/>
   <text x="786" y="556" class="f" style="font-size:12px;font-weight:700;fill:#ffffff;">保存 (OK)</text>
   <rect x="860" y="538" width="92" height="28" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
