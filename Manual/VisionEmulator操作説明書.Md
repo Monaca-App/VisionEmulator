@@ -9,7 +9,7 @@
 
 > [!NOTE]
 > **本操作説明書の対象範囲**  
-> 本操作説明書は [VisionEmulator設計仕様書.Md](../../../Apr/rule/Design/VisionEmulator設計仕様書.Md) に基づき、全 6 画面の操作方法・全 7 配信モード・5 種合成ワーク生成・6 大光学異常注入・混同行列ベンチマーク・自動回帰パック生成・実践チュートリアル・CLI リファレンス・FAQ まで網羅的に解説しています。
+> 本操作説明書は VisionEmulator設計仕様書.Md (Internal Design Spec) に基づき、全 6 画面の操作方法・全 7 配信モード・5 種合成ワーク生成・6 大光学異常注入・混同行列ベンチマーク・自動回帰パック生成・実践チュートリアル・CLI リファレンス・FAQ まで網羅的に解説しています。
 
 ---
 
@@ -198,6 +198,22 @@
 | **Read** | [Barcode](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Read/Barcode/Barcode取扱説明書.Md) / [7Seg](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Read/7Seg/7Seg取扱説明書.Md) / [Ocr](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Read/Ocr/Ocr取扱説明書.Md) | `Vis_ReadBarcode` / `Vis_Read7Seg` / `Vis_Ocr` |
 | **Inspect** | [Color](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Inspect/Color/Color取扱説明書.Md) / [Inspect](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Inspect/Inspect/Inspect取扱説明書.Md) / [Measure](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Inspect/Measure/Measure取扱説明書.Md) | `Vis_CheckColor` / `Vis_CheckPresence`・`Vis_DiffCheck` / `Vis_MeasureDim` |
 | **AI** | [AI](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/AI/AI/AI取扱説明書.Md) | `Vis_OnnxInfer` |
+
+---
+
+### 4.1 機能別専用チューニングタブ画面イメージ（`IVisionEmulatorTab` 全 7 拡張）
+
+導入済みの `VisionAnalysis.*.dll` 拡張プラグインが検出されると、仮想カメラ設定ダイアログに各機能専用のチューニングタブが動的追加されます。
+
+| 拡張機能 | 専用チューニングタブ画面イメージ | 主なシミュレート・検証設定 |
+| :--- | :--- | :--- |
+| **7Seg** | ![7Seg 拡張タブ](./images/vision_emulator_tab_7seg.svg) | 合成 7Seg 数値・桁数、セグメント欠け・ちらつき注入、期待読取値 |
+| **Barcode** | ![Barcode 拡張タブ](./images/vision_emulator_tab_barcode.svg) | QR/1D コード規格・文字列、印刷かすれ・傾き角注入、期待読取値 |
+| **Ocr** | ![Ocr 拡張タブ](./images/vision_emulator_tab_ocr.svg) | 合成印字テキスト・フォント、文字潰れ・ノイズ注入、期待読取値 |
+| **Color** | ![Color 拡張タブ](./images/vision_emulator_tab_color.svg) | 合成 LED 発光状態・HSV、外乱光色温度・輝度ドリフト、期待判定ラベル |
+| **Inspect** | ![Inspect 拡張タブ](./images/vision_emulator_tab_inspect.svg) | 基準ワークテンプレート、疑似傷・位置ズレ注入、一致率期待判定 |
+| **Measure** | ![Measure 拡張タブ](./images/vision_emulator_tab_measure.svg) | ターゲット寸法 (mm/px)、寸法公差外れ・エッジぼけ注入、期待レンジ |
+| **AI** | ![AI 拡張タブ](./images/vision_emulator_tab_ai.svg) | 評価対象 ONNX モデル、推論信頼度閾値 (%)、混同行列期待クラス |
 
 ---
 
