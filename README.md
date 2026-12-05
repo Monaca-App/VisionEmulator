@@ -329,3 +329,12 @@ whoami
 2. デスクトップ `Monaca\License\`（または `Monaca\` 直下）
 3. `Setting.xml` 配置ディレクトリ
 4. `VisionEmulator.exe` 実行ディレクトリ
+
+---
+
+## 📄 ライセンス & サポート
+
+* **開発元**: [Monaca アプリ工房 (Monaca App Store)](https://github.com/Monaca-App/store)
+* **連携製品・姉妹ツール**: [VisionAddIn](https://github.com/Monaca-App/VisionAddIn) ／ [TermAddIn](https://github.com/Monaca-App/TermAddIn) ／ [SeqAnalyzer](https://github.com/Monaca-App/SeqAnalyzer)
+* **Copyright**: Copyright (C) Monaca App Store 2026 All rights reserved.
+* **お問い合わせ**: 不具合報告や機能要望は、GitHub の Issue までお気軽にお寄せください。
