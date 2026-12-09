@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 580" width="820" height="580">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .title { font-size: 12px; fill: #0f172a; }
+      .lbl { font-size: 12px; fill: #0f172a; }
+      .sub { font-size: 11px; fill: #475569; }
+      .tab { font-size: 12px; fill: #334155; }
+      .tabAct { font-size: 12px; fill: #1d4ed8; font-weight: 600; }
+      .grp { font-size: 12px; fill: #1e293b; }
+    </style>
+  </defs>
+
+  <rect width="820" height="580" fill="#f0f0f0" stroke="#94a3b8"/>
+  <rect x="0" y="0" width="820" height="32" fill="#ffffff"/>
+  <rect x="10" y="8" width="16" height="16" rx="3" fill="#ea580c"/>
+  <text x="34" y="21" class="f title">仮想カメラチャネル詳細設定 — Line1_LED_Cam</text>
+  <text x="796" y="21" class="f sub">✕</text>
+
+  <rect x="0" y="32" width="820" height="44" fill="#ffffff"/>
+  <text x="16" y="59" class="f lbl">チャネル名:</text>
+  <rect x="98" y="42" width="220" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="104" y="58" class="f lbl">Line1_LED_Cam</text>
+  <text x="338" y="59" class="f lbl">動作モード:</text>
+  <rect x="418" y="42" width="242" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="425" y="58" class="f lbl">合成 HTTP MJPEG 配信</text>
+  <text x="644" y="58" class="f sub">▾</text>
+
+  <rect x="4" y="82" width="160" height="24" fill="#e5e7eb" stroke="#cbd5e1"/>
+  <text x="28" y="98" class="f tab">入力・出力ストリーム</text>
+  <rect x="166" y="80" width="182" height="26" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="184" y="97" class="f tabAct">合成プリセット・ワーク生成</text>
+  <rect x="350" y="82" width="162" height="24" fill="#e5e7eb" stroke="#cbd5e1"/>
+  <text x="374" y="98" class="f tab">光学異常・欠陥注入</text>
+  <rect x="514" y="82" width="126" height="24" fill="#e5e7eb" stroke="#cbd5e1"/>
+  <text x="536" y="98" class="f tab">シナリオ・トリガ</text>
+
+  <rect x="4" y="105" width="812" height="424" fill="#f5f5f5" stroke="#cbd5e1"/>
+
+  <text x="20" y="132" class="f lbl">初期ワーク値 (LED色 / 数値 / 印字文字列 / MISSING):</text>
+  <rect x="20" y="144" width="224" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="26" y="160" class="f lbl">GREEN</text>
+  <rect x="252" y="142" width="114" height="26" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="272" y="159" class="f lbl">プレビュー更新</text>
+
+  <rect x="20" y="182" width="346" height="330" fill="none" stroke="#cbd5e1"/>
+  <rect x="28" y="174" width="154" height="16" fill="#f5f5f5"/>
+  <text x="32" y="186" class="f grp">プリセット詳細パラメータ</text>
+
+  <text x="34" y="216" class="f lbl">LED 個数 (1〜8):</text>
+  <rect x="202" y="200" width="90" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="208" y="216" class="f lbl">3</text>
+
+  <text x="34" y="254" class="f lbl">点滅周期 (ms, 0=常時):</text>
+  <rect x="202" y="238" width="90" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="208" y="254" class="f lbl">0</text>
+
+  <text x="34" y="292" class="f lbl">デューティ比 (%):</text>
+  <rect x="202" y="276" width="90" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="208" y="292" class="f lbl">50</text>
+
+  <text x="34" y="340" class="f sub">※ タブ①で選択した合成プリセットに応じて</text>
+  <text x="34" y="358" class="f sub">　LED / 7Seg / Barcode / PCB / OCR の</text>
+  <text x="34" y="376" class="f sub">　専用パラメータが自動で切り替わります。</text>
+
+  <rect x="380" y="142" width="410" height="370" fill="#0f172a" stroke="#334155"/>
+  <circle cx="485" cy="327" r="46" fill="#22c55e"/>
+  <circle cx="585" cy="327" r="46" fill="#22c55e"/>
+  <circle cx="685" cy="327" r="46" fill="#22c55e"/>
+
+  <line x1="0" y1="530" x2="820" y2="530" stroke="#cbd5e1"/>
+  <rect x="0" y="531" width="820" height="49" fill="#f0f0f0"/>
+  <text x="18" y="560" class="f lbl">拡張機能タブ:</text>
+  <rect x="114" y="544" width="260" height="24" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="122" y="560" class="f lbl">(基本4タブのみ — 拡張タブ非表示)</text>
+  <text x="360" y="560" class="f sub">▾</text>
+  <rect x="588" y="542" width="108" height="28" rx="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="615" y="560" class="f lbl">保存 (OK)</text>
+  <rect x="708" y="542" width="98" height="28" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="730" y="560" class="f lbl">キャンセル</text>
+</svg>

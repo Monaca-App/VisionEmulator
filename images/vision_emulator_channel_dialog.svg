@@ -1,114 +1,117 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 590" width="980" height="590">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 580" width="820" height="580">
   <defs>
     <style>
       .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
-      .mono { font-family: Consolas, "Courier New", monospace; }
-      .title { font-size: 13px; font-weight: 600; fill: #0f172a; }
-      .sec { font-size: 12px; font-weight: 700; fill: #1e293b; }
-      .lbl { font-size: 11px; fill: #475569; }
-      .val { font-size: 11px; font-weight: 600; fill: #0f172a; }
-      .btn { font-size: 11px; font-weight: 600; fill: #1e293b; }
+      .title { font-size: 12px; fill: #0f172a; }
+      .lbl { font-size: 12px; fill: #0f172a; }
+      .sub { font-size: 11px; fill: #475569; }
+      .tab { font-size: 12px; fill: #334155; }
+      .tabAct { font-size: 12px; fill: #1d4ed8; font-weight: 600; }
+      .grp { font-size: 12px; fill: #1e293b; }
     </style>
-    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
-      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
-    </filter>
   </defs>
 
-  <rect width="980" height="590" fill="#eef2f6"/>
-  <rect x="14" y="12" width="952" height="566" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#sh)"/>
+  <rect width="820" height="580" fill="#f0f0f0" stroke="#94a3b8"/>
+  <rect x="0" y="0" width="820" height="32" fill="#ffffff"/>
+  <rect x="10" y="8" width="16" height="16" rx="3" fill="#ea580c"/>
+  <text x="34" y="21" class="f title">仮想カメラチャネル詳細設定 — Line1_LED_Cam</text>
+  <text x="796" y="21" class="f sub">✕</text>
 
-  <!-- Title Bar -->
-  <path d="M22,12 H958 A8,8 0 0 1 966,20 V44 H14 V20 A8,8 0 0 1 22,12 Z" fill="#f1f5f9"/>
-  <line x1="14" y1="44" x2="966" y2="44" stroke="#cbd5e1"/>
-  <text x="28" y="32" class="f title">仮想カメラチャネル詳細設定 (VisionChannelConfigDialog) — Line1_LED_Cam</text>
-  <text x="944" y="32" class="f lbl">✕</text>
+  <rect x="0" y="32" width="820" height="44" fill="#ffffff"/>
+  <text x="16" y="59" class="f lbl">チャネル名:</text>
+  <rect x="98" y="42" width="220" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="104" y="58" class="f lbl">Line1_LED_Cam</text>
+  <text x="338" y="59" class="f lbl">動作モード:</text>
+  <rect x="418" y="42" width="242" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="425" y="58" class="f lbl">合成 HTTP MJPEG 配信</text>
+  <text x="644" y="58" class="f sub">▾</text>
 
-  <!-- Header -->
-  <rect x="24" y="54" width="932" height="44" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
-  <text x="38" y="80" class="f lbl">チャネル名:</text>
-  <rect x="108" y="64" width="200" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="116" y="80" class="mono val">Line1_LED_Cam</text>
-  <text x="326" y="80" class="f lbl">動作モード:</text>
-  <rect x="396" y="64" width="280" height="24" rx="4" fill="#ffffff" stroke="#4f46e5"/>
-  <text x="406" y="80" class="f val" style="fill:#3730a3;">合成ワーク HTTP MJPEG 配信 (SyntheticHttpMjpeg) ▾</text>
+  <rect x="4" y="80" width="160" height="26" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="28" y="97" class="f tabAct">入力・出力ストリーム</text>
+  <rect x="166" y="82" width="182" height="24" fill="#e5e7eb" stroke="#cbd5e1"/>
+  <text x="184" y="98" class="f tab">合成プリセット・ワーク生成</text>
+  <rect x="350" y="82" width="162" height="24" fill="#e5e7eb" stroke="#cbd5e1"/>
+  <text x="374" y="98" class="f tab">光学異常・欠陥注入</text>
+  <rect x="514" y="82" width="126" height="24" fill="#e5e7eb" stroke="#cbd5e1"/>
+  <text x="536" y="98" class="f tab">シナリオ・トリガ</text>
 
-  <!-- Tabs -->
-  <rect x="24" y="108" width="142" height="28" rx="4" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
-  <text x="36" y="126" class="f val" style="fill:#3730a3;">入力・出力ストリーム</text>
-  <rect x="170" y="108" width="160" height="28" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
-  <text x="182" y="126" class="f lbl">合成プリセット・ワーク生成</text>
-  <rect x="334" y="108" width="130" height="28" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
-  <text x="348" y="126" class="f lbl">光学異常・欠陥注入</text>
-  <rect x="468" y="108" width="116" height="28" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
-  <text x="480" y="126" class="f lbl">シナリオ・トリガ</text>
-  <rect x="588" y="108" width="96" height="28" rx="4" fill="#eef2ff" stroke="#818cf8"/>
-  <text x="602" y="126" class="f val" style="fill:#3730a3;">[Color] 評価</text>
-  <rect x="688" y="108" width="104" height="28" rx="4" fill="#eef2ff" stroke="#818cf8"/>
-  <text x="700" y="126" class="f val" style="fill:#3730a3;">[Inspect] 評価</text>
+  <rect x="4" y="105" width="812" height="424" fill="#f5f5f5" stroke="#cbd5e1"/>
 
-  <!-- Tab Body -->
-  <rect x="24" y="135" width="932" height="390" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="20" y="120" width="372" height="250" fill="none" stroke="#cbd5e1"/>
+  <rect x="28" y="112" width="118" height="16" fill="#f5f5f5"/>
+  <text x="32" y="124" class="f grp">入力フレームソース</text>
 
-  <!-- Left: Input Source -->
-  <rect x="40" y="152" width="420" height="190" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
-  <text x="54" y="174" class="f sec">① 入力フレームソース</text>
-  <line x1="40" y1="184" x2="460" y2="184" stroke="#e2e8f0"/>
-  <text x="54" y="208" class="f lbl">入力種別:</text>
-  <rect x="148" y="192" width="292" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="158" y="208" class="f val">合成ワークジェネレータ (LedIndicatorPanel) ▾</text>
-  <text x="54" y="242" class="f lbl">解像度:</text>
-  <rect x="148" y="226" width="130" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="158" y="242" class="mono val">1280 x 720 ▾</text>
-  <text x="292" y="242" class="f lbl">FPS:</text>
-  <rect x="330" y="226" width="60" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="348" y="242" class="mono val">15</text>
-  <text x="54" y="276" class="f lbl">タイムスタンプ:</text>
-  <text x="148" y="276" class="f val">☑ フレーム左上へミリ秒精度重畳</text>
-  <text x="54" y="308" class="f lbl">背景パターン:</text>
-  <rect x="148" y="292" width="292" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="158" y="308" class="f val">暗背景 (ダークマット治具模擬) ▾</text>
+  <text x="34" y="150" class="f lbl">合成プリセット:</text>
+  <rect x="140" y="135" width="232" height="22" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="146" y="150" class="f lbl">LED インジケータパネル</text>
+  <text x="358" y="150" class="f sub">▾</text>
 
-  <text x="470" y="252" class="f" style="font-size:22px;font-weight:700;fill:#4f46e5;">➔</text>
+  <text x="34" y="180" class="f lbl">幅(px):</text>
+  <rect x="82" y="165" width="56" height="22" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="88" y="180" class="f lbl">640</text>
+  <text x="148" y="180" class="f lbl">高さ(px):</text>
+  <rect x="206" y="165" width="56" height="22" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="212" y="180" class="f lbl">480</text>
+  <text x="272" y="180" class="f lbl">FPS:</text>
+  <rect x="304" y="165" width="68" height="22" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="310" y="180" class="f lbl">15</text>
 
-  <!-- Right: Output Stream -->
-  <rect x="500" y="152" width="440" height="190" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
-  <text x="514" y="174" class="f sec">② 仮想カメラ出力インタフェース</text>
-  <line x1="500" y1="184" x2="940" y2="184" stroke="#e2e8f0"/>
-  <text x="514" y="208" class="f lbl">出力方式:</text>
-  <rect x="612" y="192" width="312" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="622" y="208" class="mono val">HTTP MJPEG + Snapshot + Trigger API ▾</text>
-  <text x="514" y="242" class="f lbl">バインド:</text>
-  <rect x="612" y="226" width="150" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="622" y="242" class="mono val">127.0.0.1</text>
-  <text x="774" y="242" class="f lbl">ポート:</text>
-  <rect x="816" y="226" width="80" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="826" y="242" class="mono val">18080</text>
-  <text x="514" y="276" class="f lbl">JPEG品質:</text>
-  <rect x="612" y="260" width="80" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="634" y="276" class="mono val">90 %</text>
-  <text x="514" y="314" class="f lbl" style="fill:#047857;">※ 既定ループバック限定・カーネルドライバ不要</text>
+  <text x="34" y="210" class="f lbl">背景パターン:</text>
+  <rect x="140" y="195" width="232" height="22" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="146" y="210" class="f lbl">暗背景 (ダークマット治具)</text>
+  <text x="358" y="210" class="f sub">▾</text>
 
-  <!-- Bottom Box: Quick Optical Fault Summary -->
-  <rect x="40" y="356" width="900" height="152" rx="6" fill="#eef2ff" stroke="#a5b4fc"/>
-  <text x="54" y="378" class="f sec" style="fill:#3730a3;">③ 光学異常・不良ワーク注入クイック設定（詳細設定は [光学異常・欠陥注入] タブ）</text>
-  <line x1="40" y1="388" x2="940" y2="388" stroke="#c7d2fe"/>
-  <text x="56" y="414" class="f val">☑ 露出・照度変動 (±20% ランダム)</text>
-  <text x="346" y="414" class="f val">☐ フォーカスぼけ (Gaussian Blur)</text>
-  <text x="640" y="414" class="f val">☑ 位置ズレ・回転 (±4px / ±1.5°)</text>
-  <text x="56" y="442" class="f val">☐ センサーノイズ・ハレーション</text>
-  <text x="346" y="442" class="f val">☑ 擬似欠陥オーバーレイ (15%確率でLED消灯NG)</text>
-  <text x="640" y="442" class="f val">☐ フレームドロップ・瞬断</text>
-  <rect x="56" y="460" width="868" height="36" rx="4" fill="#ffffff" stroke="#c7d2fe"/>
-  <text x="68" y="482" class="mono lbl">VisionAddIn 接続例: Cam_Open("HTTP:http://127.0.0.1:18080/snapshot.png")  /  Python: cv2.VideoCapture("http://127.0.0.1:18080/mjpeg")</text>
+  <text x="34" y="236" class="f lbl" style="font-size:11px;">入力画像フォルダ (FolderHttpMjpeg):</text>
+  <rect x="34" y="242" width="286" height="22" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="40" y="257" class="f sub">.\TestImages</text>
+  <rect x="324" y="242" width="48" height="22" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="336" y="257" class="f sub">参照</text>
 
-  <!-- Footer -->
-  <text x="40" y="556" class="f lbl" style="font-weight:700;">拡張機能タブ:</text>
-  <rect x="128" y="538" width="260" height="28" rx="4" fill="#ffffff" stroke="#4f46e5"/>
-  <text x="138" y="556" class="f val">AI — ONNX 外観 AI 推論 (選択1件のみ表示)</text>
-  <text x="374" y="556" class="f lbl">▼</text>
-  <rect x="760" y="538" width="92" height="28" rx="4" fill="#4f46e5"/>
-  <text x="786" y="556" class="f" style="font-size:12px;font-weight:700;fill:#ffffff;">保存 (OK)</text>
-  <rect x="860" y="538" width="92" height="28" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
-  <text x="878" y="556" class="f btn">キャンセル</text>
+  <text x="34" y="284" class="f lbl" style="font-size:11px;">上流カメラ指定 (CameraFaultProxy):</text>
+  <rect x="34" y="290" width="338" height="22" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="40" y="305" class="f sub">0  (USB番号 / RTSP / HTTP MJPEG URL)</text>
+
+  <rect x="34" y="328" width="14" height="14" rx="2" fill="#1d4ed8"/>
+  <text x="37" y="339" class="f" style="font-size:11px;fill:#ffffff;">✓</text>
+  <text x="56" y="340" class="f lbl">フレーム左上へミリ秒タイムスタンプ重畳</text>
+
+  <rect x="406" y="120" width="380" height="250" fill="none" stroke="#cbd5e1"/>
+  <rect x="414" y="112" width="152" height="16" fill="#f5f5f5"/>
+  <text x="418" y="124" class="f grp">仮想カメラ出力 (Endpoint)</text>
+
+  <text x="422" y="152" class="f lbl">バインドIP:</text>
+  <rect x="528" y="136" width="230" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="534" y="152" class="f lbl">127.0.0.1</text>
+
+  <text x="422" y="188" class="f lbl">HTTP ポート:</text>
+  <rect x="528" y="172" width="100" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="534" y="188" class="f lbl">18080</text>
+
+  <text x="422" y="224" class="f lbl">JPEG 品質 (%):</text>
+  <rect x="528" y="208" width="100" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="534" y="224" class="f lbl">90</text>
+
+  <text x="422" y="266" class="f sub">既定はループバック (127.0.0.1) 限定バインドです。</text>
+  <text x="422" y="284" class="f sub">HTTP MJPEG: /mjpeg / 静止画: /snapshot.png</text>
+
+  <rect x="20" y="384" width="766" height="126" fill="none" stroke="#cbd5e1"/>
+  <rect x="28" y="376" width="124" height="16" fill="#f5f5f5"/>
+  <text x="32" y="388" class="f grp">光学異常クイック設定</text>
+
+  <rect x="36" y="408" width="14" height="14" rx="2" fill="#1d4ed8"/>
+  <text x="39" y="419" class="f" style="font-size:11px;fill:#ffffff;">✓</text>
+  <text x="58" y="420" class="f lbl">光学異常・擬似欠陥注入を有効にする</text>
+  <text x="36" y="446" class="f sub">詳細な異常種別(露出・ぼけ・位置ズレ・ノイズ・擬似欠陥・フレームドロップ)は [光学異常・欠陥注入] タブで設定できます。</text>
+
+  <line x1="0" y1="530" x2="820" y2="530" stroke="#cbd5e1"/>
+  <rect x="0" y="531" width="820" height="49" fill="#f0f0f0"/>
+  <text x="18" y="560" class="f lbl">拡張機能タブ:</text>
+  <rect x="114" y="544" width="260" height="24" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="122" y="560" class="f lbl">(基本4タブのみ — 拡張タブ非表示)</text>
+  <text x="360" y="560" class="f sub">▾</text>
+  <rect x="588" y="542" width="108" height="28" rx="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="615" y="560" class="f lbl">保存 (OK)</text>
+  <rect x="708" y="542" width="98" height="28" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="730" y="560" class="f lbl">キャンセル</text>
 </svg>

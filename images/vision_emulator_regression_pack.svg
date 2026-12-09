@@ -48,42 +48,39 @@
   <line x1="24" y1="201" x2="956" y2="201" stroke="#cbd5e1"/>
 
   <text x="38" y="222" class="f sec">含める</text>
-  <text x="96" y="222" class="f sec">相対画像パス</text>
-  <text x="366" y="222" class="f sec">対象 ROI</text>
-  <text x="488" y="222" class="f sec">期待ラベル (Ground Truth)</text>
-  <text x="684" y="222" class="f sec">カテゴリ / メモ</text>
+  <text x="92" y="222" class="f sec">ステップ名</text>
+  <text x="236" y="222" class="f sec">相対画像パス</text>
+  <text x="526" y="222" class="f sec">期待ラベル (OK/NG)</text>
+  <text x="710" y="222" class="f sec">ワーク値</text>
   <line x1="24" y1="230" x2="956" y2="230" stroke="#e2e8f0"/>
 
   <rect x="25" y="231" width="930" height="30" fill="#f0fdf4"/>
   <text x="48" y="250" class="f val">☑</text>
-  <text x="96" y="250" class="mono val">ok\20261203_080101_001.png</text>
-  <text x="366" y="250" class="mono val">LED1_ROI</text>
-  <text x="488" y="250" class="mono val" style="fill:#15803d;">OK:GREEN</text>
-  <text x="684" y="250" class="f lbl">良品通常サンプル</text>
+  <text x="92" y="250" class="mono val">Step001_LED_OK</text>
+  <text x="236" y="250" class="mono val">ok\20261203_080101_001.png</text>
+  <text x="526" y="250" class="mono val" style="fill:#15803d;">OK</text>
+  <text x="710" y="250" class="mono lbl">GREEN</text>
 
   <rect x="25" y="261" width="930" height="30" fill="#fee2e2"/>
   <text x="48" y="280" class="f val">☑</text>
-  <text x="96" y="280" class="mono val">ng\20261203_080412_042.png</text>
-  <text x="366" y="280" class="mono val">LED1_ROI</text>
-  <text x="488" y="280" class="mono val" style="fill:#b91c1c;">NG:OFF</text>
-  <text x="684" y="280" class="f lbl">現場NG採取 (LED不点灯)</text>
+  <text x="92" y="280" class="mono val">Step002_LED_OFF</text>
+  <text x="236" y="280" class="mono val">ng\20261203_080412_042.png</text>
+  <text x="526" y="280" class="mono val" style="fill:#b91c1c;">NG</text>
+  <text x="710" y="280" class="mono lbl">OFF</text>
 
   <rect x="25" y="291" width="930" height="30" fill="#fee2e2"/>
   <text x="48" y="310" class="f val">☑</text>
-  <text x="96" y="310" class="mono val">ng\20261203_081205_099.png</text>
-  <text x="366" y="310" class="mono val">PCB_C12_ROI</text>
-  <text x="488" y="310" class="mono val" style="fill:#b91c1c;">NG:MISSING</text>
-  <text x="684" y="310" class="f lbl">現場NG採取 (部品C12欠品)</text>
+  <text x="92" y="310" class="mono val">Step003_C12_NG</text>
+  <text x="236" y="310" class="mono val">ng\20261203_081205_099.png</text>
+  <text x="526" y="310" class="mono val" style="fill:#b91c1c;">NG</text>
+  <text x="710" y="310" class="mono lbl">MISSING_C12</text>
 
   <rect x="25" y="321" width="930" height="30" fill="#f0fdf4"/>
   <text x="48" y="340" class="f val">☑</text>
-  <text x="96" y="340" class="mono val">ok\20261203_081533_120.png</text>
-  <text x="366" y="340" class="mono val">METER_7SEG</text>
-  <text x="488" y="340" class="mono val" style="fill:#15803d;">12.34</text>
-  <text x="684" y="340" class="f lbl">7セグ読取正解値</text>
-
-  <rect x="38" y="456" width="904" height="46" rx="4" fill="#f8fafc" stroke="#e2e8f0"/>
-  <text x="52" y="484" class="f lbl">☑ すべての画像パスを相対パスで記録（PC間移動・Git管理対応）   |   ☑ XML XXE防止スキーマ準拠で出力</text>
+  <text x="92" y="340" class="mono val">Step004_7SEG_OK</text>
+  <text x="236" y="340" class="mono val">ok\20261203_081533_120.png</text>
+  <text x="526" y="340" class="mono val" style="fill:#15803d;">OK</text>
+  <text x="710" y="340" class="mono lbl">12.34</text>
 
   <!-- Footer -->
   <rect x="610" y="532" width="166" height="30" rx="4" fill="#eff6ff" stroke="#3b82f6"/>

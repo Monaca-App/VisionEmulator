@@ -24,83 +24,127 @@
   <text x="28" y="32" class="f title">検査精度ベンチマーク・混同行列評価 (VisionBenchmarkForm) — VisionAnalysis.Color</text>
   <text x="944" y="32" class="f lbl">✕</text>
 
-  <!-- Control Bar -->
+  <!-- Control Bar (登録チャネル + 対象アドオン) -->
   <rect x="24" y="54" width="932" height="42" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
-  <text x="38" y="79" class="f lbl">評価対象パック:</text>
-  <rect x="128" y="63" width="236" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="138" y="79" class="mono val">line1_regression_500.vemu.xml</text>
-  <text x="378" y="79" class="f lbl">拡張アドオン:</text>
-  <rect x="454" y="63" width="180" height="24" rx="4" fill="#ffffff" stroke="#4f46e5"/>
-  <text x="464" y="79" class="mono val" style="fill:#3730a3;">VisionAnalysis.Color ▾</text>
-  <rect x="646" y="63" width="124" height="24" rx="4" fill="#4f46e5"/>
-  <text x="664" y="79" class="f" style="font-size:11px;font-weight:700;fill:#ffffff;">▶ 一括評価実行</text>
-  <rect x="780" y="63" width="164" height="24" rx="4" fill="#eff6ff" stroke="#3b82f6"/>
-  <text x="794" y="79" class="f btn" style="fill:#1d4ed8;">📄 CSV/HTMLレポート出力</text>
+  <text x="34" y="79" class="f lbl">チャネル:</text>
+  <rect x="86" y="63" width="232" height="24" rx="4" fill="#ffffff" stroke="#4f46e5"/>
+  <text x="94" y="79" class="mono val" style="fill:#3730a3;font-size:10px;">Line1_LED_Cam (500ステップ)</text>
+  <text x="304" y="79" class="f lbl">▼</text>
+  <text x="328" y="79" class="f lbl">対象アドオン:</text>
+  <rect x="404" y="63" width="218" height="24" rx="4" fill="#ffffff" stroke="#4f46e5"/>
+  <text x="412" y="79" class="mono val" style="fill:#3730a3;font-size:10.5px;">VisionAnalysis.Color ▼</text>
+  <rect x="626" y="63" width="138" height="24" rx="4" fill="#4f46e5"/>
+  <text x="695" y="79" text-anchor="middle" class="f" style="font-size:11px;font-weight:700;fill:#ffffff;">▶ ベンチマーク実行</text>
+  <rect x="772" y="63" width="174" height="24" rx="4" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="859" y="79" text-anchor="middle" class="f btn" style="fill:#1d4ed8;">CSV / HTML レポート出力</text>
 
-  <!-- KPI Cards -->
-  <rect x="24" y="108" width="222" height="76" rx="6" fill="#dcfce7" stroke="#22c55e"/>
-  <text x="38" y="130" class="f lbl" style="fill:#166534;">不良見逃し率 (Escape Rate)</text>
-  <text x="38" y="166" class="mono" style="font-size:28px;font-weight:700;fill:#15803d;">0.00 %</text>
-  <text x="150" y="164" class="f val" style="fill:#15803d;">(FN = 0 / PASS)</text>
+  <!-- Left: Single KPI Summary Label + 2x2 Confusion Matrix -->
+  <rect x="24" y="108" width="440" height="456" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="25" y="109" width="438" height="28" rx="5" fill="#f1f5f9"/>
+  <text x="38" y="127" class="f sec">評価 KPI サマリー ＆ 混同行列（Confusion Matrix）</text>
+  <line x1="24" y1="137" x2="464" y2="137" stroke="#cbd5e1"/>
 
-  <rect x="260" y="108" width="222" height="76" rx="6" fill="#eff6ff" stroke="#3b82f6"/>
-  <text x="274" y="130" class="f lbl" style="fill:#1e40af;">総合正解率 (Accuracy)</text>
-  <text x="274" y="166" class="mono" style="font-size:28px;font-weight:700;fill:#1d4ed8;">99.40 %</text>
-  <text x="404" y="164" class="f lbl">(497/500)</text>
+  <!-- Single KPI Summary Label -->
+  <rect x="38" y="146" width="412" height="72" rx="5" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="48" y="164" class="mono val" style="fill:#15803d;font-size:10.5px;">[Addon] VisionAnalysis.Color  (Fallback: [Pixel])</text>
+  <text x="48" y="184" class="mono lbl" style="fill:#166534;font-size:10.5px;">Accuracy: 99.4% | Precision: 97.1% | Recall: 100.0%</text>
+  <text x="48" y="204" class="mono lbl" style="fill:#166534;font-size:10.5px;">TP=100 TN=397 FP=3 FN=0 | Avg: 8.4ms | P95: 13.2ms</text>
 
-  <rect x="496" y="108" width="222" height="76" rx="6" fill="#fefce8" stroke="#ca8a04"/>
-  <text x="510" y="130" class="f lbl" style="fill:#854d0e;">良品過検出 (False Positive)</text>
-  <text x="510" y="166" class="mono" style="font-size:28px;font-weight:700;fill:#a16207;">0.60 %</text>
-  <text x="630" y="164" class="f lbl">(FP = 3件)</text>
+  <text x="158" y="238" class="f sec">実測: NG (不良検出)</text>
+  <text x="314" y="238" class="f sec">実測: OK (良品判定)</text>
+  <text x="38" y="312" class="f sec">正解:</text>
+  <text x="38" y="330" class="f sec">NG (不良)</text>
+  <text x="38" y="450" class="f sec">正解:</text>
+  <text x="38" y="468" class="f sec">OK (良品)</text>
 
-  <rect x="732" y="108" width="224" height="76" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
-  <text x="746" y="130" class="f lbl">平均処理時間 / P95</text>
-  <text x="746" y="166" class="mono" style="font-size:24px;font-weight:700;fill:#0f172a;">11.4 / 16.2 ms</text>
+  <rect x="136" y="254" width="148" height="128" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="154" y="286" class="f val" style="fill:#166534;">TP (正検出)</text>
+  <text x="178" y="340" class="mono" style="font-size:32px;font-weight:700;fill:#15803d;">100</text>
 
-  <!-- Left: 2x2 Confusion Matrix -->
-  <rect x="24" y="198" width="456" height="366" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
-  <rect x="25" y="199" width="454" height="28" rx="5" fill="#f1f5f9"/>
-  <text x="38" y="217" class="f sec">混同行列（Confusion Matrix: 500 ワーク評価）</text>
-  <line x1="24" y1="227" x2="480" y2="227" stroke="#cbd5e1"/>
+  <rect x="296" y="254" width="148" height="128" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="314" y="286" class="f val" style="fill:#64748b;">FN (見逃し)</text>
+  <text x="358" y="340" class="mono" style="font-size:32px;font-weight:700;fill:#15803d;">0</text>
 
-  <text x="174" y="256" class="f sec">実測: NG (不良検出)</text>
-  <text x="334" y="256" class="f sec">実測: OK (良品判定)</text>
-  <text x="42" y="330" class="f sec">正解:</text>
-  <text x="42" y="348" class="f sec">NG (不良)</text>
-  <text x="42" y="454" class="f sec">正解:</text>
-  <text x="42" y="472" class="f sec">OK (良品)</text>
+  <rect x="136" y="394" width="148" height="128" rx="6" fill="#fefce8" stroke="#eab308"/>
+  <text x="154" y="426" class="f val" style="fill:#854d0e;">FP (過検出)</text>
+  <text x="198" y="480" class="mono" style="font-size:32px;font-weight:700;fill:#a16207;">3</text>
 
-  <rect x="148" y="272" width="152" height="118" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5"/>
-  <text x="166" y="302" class="f val" style="fill:#166534;">TP (正検出)</text>
-  <text x="192" y="352" class="mono" style="font-size:32px;font-weight:700;fill:#15803d;">100</text>
+  <rect x="296" y="394" width="148" height="128" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="314" y="426" class="f val" style="fill:#166534;">TN (正良品)</text>
+  <text x="338" y="480" class="mono" style="font-size:32px;font-weight:700;fill:#15803d;">397</text>
 
-  <rect x="310" y="272" width="152" height="118" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
-  <text x="328" y="302" class="f val" style="fill:#64748b;">FN (見逃し)</text>
-  <text x="372" y="352" class="mono" style="font-size:32px;font-weight:700;fill:#15803d;">0</text>
+  <!-- Right: 5-Column DataGridView (ステップ / ワーク値 / 期待 / 実測 / 分類) -->
+  <rect x="476" y="108" width="480" height="456" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="477" y="109" width="478" height="28" rx="5" fill="#f1f5f9"/>
+  <text x="490" y="127" class="f sec">ステップ別評価結果一覧（5 列 DataGridView）</text>
+  <line x1="476" y1="137" x2="956" y2="137" stroke="#cbd5e1"/>
 
-  <rect x="148" y="400" width="152" height="118" rx="6" fill="#fefce8" stroke="#eab308"/>
-  <text x="166" y="430" class="f val" style="fill:#854d0e;">FP (過検出)</text>
-  <text x="212" y="480" class="mono" style="font-size:32px;font-weight:700;fill:#a16207;">3</text>
+  <!-- Grid Header -->
+  <rect x="477" y="138" width="478" height="26" fill="#e2e8f0"/>
+  <line x1="476" y1="164" x2="956" y2="164" stroke="#cbd5e1"/>
+  <text x="488" y="155" class="f val">ステップ</text>
+  <text x="582" y="155" class="f val">ワーク値</text>
+  <text x="722" y="155" class="f val">期待</text>
+  <text x="794" y="155" class="f val">実測</text>
+  <text x="872" y="155" class="f val">分類</text>
 
-  <rect x="310" y="400" width="152" height="118" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5"/>
-  <text x="328" y="430" class="f val" style="fill:#166534;">TN (正良品)</text>
-  <text x="352" y="480" class="mono" style="font-size:32px;font-weight:700;fill:#15803d;">397</text>
+  <!-- Row 1 -->
+  <rect x="477" y="165" width="478" height="30" fill="#f0fdf4"/>
+  <line x1="476" y1="195" x2="956" y2="195" stroke="#e2e8f0"/>
+  <text x="488" y="184" class="mono val">Step001</text>
+  <text x="582" y="184" class="mono lbl">LED=GREEN</text>
+  <text x="722" y="184" class="mono val" style="fill:#15803d;">OK</text>
+  <text x="794" y="184" class="mono val" style="fill:#15803d;">OK</text>
+  <text x="872" y="184" class="mono val" style="fill:#15803d;">TN</text>
 
-  <!-- Right: Mismatch Breakdown -->
-  <rect x="492" y="198" width="464" height="366" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
-  <rect x="493" y="199" width="462" height="28" rx="5" fill="#f1f5f9"/>
-  <text x="506" y="217" class="f sec">不一致フレーム一覧（FP 過検出 3件 / FN 見逃し 0件）</text>
-  <line x1="492" y1="227" x2="956" y2="227" stroke="#cbd5e1"/>
-  <rect x="504" y="240" width="440" height="58" rx="4" fill="#fefce8" stroke="#fde047"/>
-  <text x="516" y="260" class="mono val">#0142  img_exp70_01.png  [正解: OK → 実測: NG (FP)]</text>
-  <text x="516" y="280" class="mono lbl">原因: 露出+70% による白飛び（HSV彩度低下: 12.1% &lt; 閾値15%）</text>
-  <rect x="504" y="308" width="440" height="58" rx="4" fill="#fefce8" stroke="#fde047"/>
-  <text x="516" y="328" class="mono val">#0289  img_exp70_02.png  [正解: OK → 実測: NG (FP)]</text>
-  <text x="516" y="348" class="mono lbl">原因: 露出+70% + Blur(4)（HSV占有率: 13.4% &lt; 閾値15%）</text>
-  <rect x="504" y="376" width="440" height="58" rx="4" fill="#fefce8" stroke="#fde047"/>
-  <text x="516" y="396" class="mono val">#0411  img_shift8_01.png [正解: OK → 実測: NG (FP)]</text>
-  <text x="516" y="416" class="mono lbl">原因: ワーク位置ズレ +8px（ROI端欠け）</text>
-  <rect x="504" y="492" width="440" height="56" rx="4" fill="#eef2ff" stroke="#a5b4fc"/>
-  <text x="516" y="514" class="f sec" style="fill:#3730a3;">CI ゲート判定: PASS（見逃し率 0.00% &lt;= 許容 0.00%）</text>
-  <text x="516" y="534" class="mono lbl">CLI 再現: VisionEmulator.exe benchmark --pack line1_regression_500.vemu.xml</text>
+  <!-- Row 2 -->
+  <rect x="477" y="196" width="478" height="30" fill="#f0fdf4"/>
+  <line x1="476" y1="226" x2="956" y2="226" stroke="#e2e8f0"/>
+  <text x="488" y="215" class="mono val">Step002</text>
+  <text x="582" y="215" class="mono lbl">LED=OFF</text>
+  <text x="722" y="215" class="mono val" style="fill:#b91c1c;">NG</text>
+  <text x="794" y="215" class="mono val" style="fill:#b91c1c;">NG</text>
+  <text x="872" y="215" class="mono val" style="fill:#15803d;">TP</text>
+
+  <!-- Row 3 -->
+  <rect x="477" y="227" width="478" height="30" fill="#fefce8"/>
+  <line x1="476" y1="257" x2="956" y2="257" stroke="#e2e8f0"/>
+  <text x="488" y="246" class="mono val">Step142</text>
+  <text x="582" y="246" class="mono lbl">LED=GREEN(+70%)</text>
+  <text x="722" y="246" class="mono val" style="fill:#15803d;">OK</text>
+  <text x="794" y="246" class="mono val" style="fill:#b91c1c;">NG</text>
+  <text x="872" y="246" class="mono val" style="fill:#a16207;">FP (過検出)</text>
+
+  <!-- Row 4 -->
+  <rect x="477" y="258" width="478" height="30" fill="#fefce8"/>
+  <line x1="476" y1="288" x2="956" y2="288" stroke="#e2e8f0"/>
+  <text x="488" y="277" class="mono val">Step289</text>
+  <text x="582" y="277" class="mono lbl">LED=GREEN(Blur4)</text>
+  <text x="722" y="277" class="mono val" style="fill:#15803d;">OK</text>
+  <text x="794" y="277" class="mono val" style="fill:#b91c1c;">NG</text>
+  <text x="872" y="277" class="mono val" style="fill:#a16207;">FP (過検出)</text>
+
+  <!-- Row 5 -->
+  <rect x="477" y="289" width="478" height="30" fill="#fefce8"/>
+  <line x1="476" y1="319" x2="956" y2="319" stroke="#e2e8f0"/>
+  <text x="488" y="308" class="mono val">Step411</text>
+  <text x="582" y="308" class="mono lbl">LED=GREEN(X+8px)</text>
+  <text x="722" y="308" class="mono val" style="fill:#15803d;">OK</text>
+  <text x="794" y="308" class="mono val" style="fill:#b91c1c;">NG</text>
+  <text x="872" y="308" class="mono val" style="fill:#a16207;">FP (過検出)</text>
+
+  <!-- Row 6 -->
+  <rect x="477" y="320" width="478" height="30" fill="#ffffff"/>
+  <line x1="476" y1="350" x2="956" y2="350" stroke="#e2e8f0"/>
+  <text x="488" y="339" class="mono val">Step500</text>
+  <text x="582" y="339" class="mono lbl">LED=GREEN</text>
+  <text x="722" y="339" class="mono val" style="fill:#15803d;">OK</text>
+  <text x="794" y="339" class="mono val" style="fill:#15803d;">OK</text>
+  <text x="872" y="339" class="mono val" style="fill:#15803d;">TN</text>
+
+  <!-- Vertical column dividers -->
+  <line x1="572" y1="138" x2="572" y2="564" stroke="#cbd5e1"/>
+  <line x1="712" y1="138" x2="712" y2="564" stroke="#cbd5e1"/>
+  <line x1="784" y1="138" x2="784" y2="564" stroke="#cbd5e1"/>
+  <line x1="862" y1="138" x2="862" y2="564" stroke="#cbd5e1"/>
 </svg>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 580" width="820" height="580">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .title { font-size: 12px; fill: #0f172a; }
+      .lbl { font-size: 12px; fill: #0f172a; }
+      .sub { font-size: 11px; fill: #475569; }
+      .dis { font-size: 12px; fill: #94a3b8; }
+      .tab { font-size: 12px; fill: #334155; }
+      .tabAct { font-size: 12px; fill: #1d4ed8; font-weight: 600; }
+      .grp { font-size: 12px; fill: #1e293b; }
+    </style>
+  </defs>
+
+  <rect width="820" height="580" fill="#f0f0f0" stroke="#94a3b8"/>
+  <rect x="0" y="0" width="820" height="32" fill="#ffffff"/>
+  <rect x="10" y="8" width="16" height="16" rx="3" fill="#ea580c"/>
+  <text x="34" y="21" class="f title">仮想カメラチャネル詳細設定 — Line1_LED_Cam</text>
+  <text x="796" y="21" class="f sub">✕</text>
+
+  <rect x="0" y="32" width="820" height="44" fill="#ffffff"/>
+  <text x="16" y="59" class="f lbl">チャネル名:</text>
+  <rect x="98" y="42" width="220" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="104" y="58" class="f lbl">Line1_LED_Cam</text>
+  <text x="338" y="59" class="f lbl">動作モード:</text>
+  <rect x="418" y="42" width="242" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="425" y="58" class="f lbl">合成 HTTP MJPEG 配信</text>
+  <text x="644" y="58" class="f sub">▾</text>
+
+  <rect x="4" y="82" width="160" height="24" fill="#e5e7eb" stroke="#cbd5e1"/>
+  <text x="28" y="98" class="f tab">入力・出力ストリーム</text>
+  <rect x="166" y="82" width="182" height="24" fill="#e5e7eb" stroke="#cbd5e1"/>
+  <text x="184" y="98" class="f tab">合成プリセット・ワーク生成</text>
+  <rect x="350" y="80" width="162" height="26" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="374" y="97" class="f tabAct">光学異常・欠陥注入</text>
+  <rect x="514" y="82" width="126" height="24" fill="#e5e7eb" stroke="#cbd5e1"/>
+  <text x="536" y="98" class="f tab">シナリオ・トリガ</text>
+
+  <rect x="4" y="105" width="812" height="424" fill="#f5f5f5" stroke="#cbd5e1"/>
+
+  <text x="20" y="138" class="f lbl">異常パターン:</text>
+  <rect x="150" y="122" width="286" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="156" y="138" class="f lbl">位置ズレ・回転</text>
+  <text x="422" y="138" class="f sub">▾</text>
+
+  <text x="20" y="170" class="f lbl">発生方式:</text>
+  <rect x="150" y="154" width="220" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="156" y="170" class="f lbl">周期発生 (N回に1回)</text>
+  <text x="356" y="170" class="f sub">▾</text>
+
+  <text x="20" y="202" class="f lbl">発生周期 (N回に1回):</text>
+  <rect x="190" y="186" width="96" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="196" y="202" class="f lbl">3</text>
+
+  <text x="20" y="234" class="f lbl">発生確率 (%):</text>
+  <rect x="190" y="218" width="96" height="23" fill="#e5e7eb" stroke="#cbd5e1"/>
+  <text x="196" y="234" class="f dis">33</text>
+
+  <text x="20" y="270" class="f lbl">露出オフセット (-80〜+80):</text>
+  <rect x="190" y="254" width="96" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="196" y="270" class="f lbl">0</text>
+
+  <text x="20" y="302" class="f lbl">ぼけ半径 (1〜10):</text>
+  <rect x="190" y="286" width="96" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="196" y="302" class="f lbl">2</text>
+
+  <text x="20" y="334" class="f lbl">位置ズレ X (px):</text>
+  <rect x="190" y="318" width="96" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="196" y="334" class="f lbl">40</text>
+
+  <text x="20" y="366" class="f lbl">位置ズレ Y (px):</text>
+  <rect x="190" y="350" width="96" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="196" y="366" class="f lbl">0</text>
+
+  <text x="20" y="398" class="f lbl">回転角 (-30〜+30°):</text>
+  <rect x="190" y="382" width="96" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="196" y="398" class="f lbl">0</text>
+
+  <text x="20" y="430" class="f lbl">ノイズ・反射強度 (%):</text>
+  <rect x="190" y="414" width="96" height="23" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="196" y="430" class="f lbl">25</text>
+
+  <rect x="454" y="122" width="336" height="388" fill="none" stroke="#cbd5e1"/>
+  <rect x="462" y="114" width="122" height="16" fill="#f5f5f5"/>
+  <text x="466" y="126" class="f grp">異常注入プレビュー</text>
+  <rect x="464" y="138" width="316" height="360" fill="#0f172a" stroke="#334155"/>
+  <circle cx="654" cy="318" r="64" fill="#22c55e"/>
+
+  <line x1="0" y1="530" x2="820" y2="530" stroke="#cbd5e1"/>
+  <rect x="0" y="531" width="820" height="49" fill="#f0f0f0"/>
+  <text x="18" y="560" class="f lbl">拡張機能タブ:</text>
+  <rect x="114" y="544" width="260" height="24" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="122" y="560" class="f lbl">(基本4タブのみ — 拡張タブ非表示)</text>
+  <text x="360" y="560" class="f sub">▾</text>
+  <rect x="588" y="542" width="108" height="28" rx="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="615" y="560" class="f lbl">保存 (OK)</text>
+  <rect x="708" y="542" width="98" height="28" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="730" y="560" class="f lbl">キャンセル</text>
+</svg>

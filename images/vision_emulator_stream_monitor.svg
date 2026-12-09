@@ -35,6 +35,10 @@
   <text x="252" y="67" class="f btn" style="fill:#3730a3;">✓ ROI枠表示</text>
   <rect x="346" y="51" width="106" height="24" rx="4" fill="#dcfce7" stroke="#22c55e"/>
   <text x="356" y="67" class="f btn" style="fill:#15803d;">✓ 判定重畳 ON</text>
+  <text x="464" y="67" class="f lbl">倍率:</text>
+  <rect x="498" y="51" width="76" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="508" y="67" class="mono td">Fit ▼</text>
+  <text x="580" y="67" class="f" style="font-size:9.5px;fill:#64748b;">(Fit/50%/100%/150%/200%)</text>
   <rect x="746" y="51" width="84" height="24" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
   <text x="758" y="67" class="f btn">⏸ 一時停止</text>
   <rect x="838" y="51" width="114" height="24" rx="4" fill="#eff6ff" stroke="#3b82f6"/>
@@ -58,18 +62,17 @@
   <rect x="498" y="90" width="458" height="260" rx="6" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5"/>
   <rect x="498" y="90" width="458" height="26" rx="5" fill="#312e81"/>
   <text x="510" y="107" class="f" style="font-size:11px;font-weight:700;fill:#ffffff;">配信フレーム（異常注入後: 露出+25% / LED1消灯欠陥 / ズレ+3px）</text>
-  <!-- Simulated Shifted PCB + Faulted LED1 OFF + ROI boxes -->
+  <!-- Simulated Shifted PCB + Single Cyan ROI Box + Top-Left Judgment Badge -->
   <rect x="554" y="140" width="358" height="190" rx="8" fill="#166534" stroke="#86efac" stroke-width="1.5"/>
   <circle cx="624" cy="200" r="20" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
-  <rect x="594" y="170" width="60" height="60" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="5,3"/>
-  <rect x="594" y="150" width="82" height="18" rx="2" fill="#ef4444"/>
-  <text x="598" y="163" class="mono" style="font-size:10px;font-weight:700;fill:#ffffff;">NG:OFF(0.4%)</text>
   <circle cx="733" cy="200" r="20" fill="#f87171" stroke="#fecaca" stroke-width="2"/>
-  <rect x="703" y="170" width="60" height="60" fill="none" stroke="#22c55e" stroke-width="2"/>
-  <rect x="703" y="150" width="84" height="18" rx="2" fill="#16a34a"/>
-  <text x="707" y="163" class="mono" style="font-size:10px;font-weight:700;fill:#ffffff;">OK:RED(46%)</text>
-  <rect x="798" y="172" width="86" height="58" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="798" y="172" width="86" height="58" rx="4" fill="#0f172a" stroke="#64748b"/>
   <text x="810" y="210" class="mono" style="font-size:22px;font-weight:700;fill:#7dd3fc;">12.34</text>
+  <!-- Single Cyan ROI Rectangle -->
+  <rect x="590" y="164" width="178" height="74" fill="none" stroke="#22d3ee" stroke-width="2.5"/>
+  <!-- Top-Left Judgment Badge -->
+  <rect x="508" y="124" width="136" height="22" rx="3" fill="#dc2626"/>
+  <text x="516" y="139" class="mono" style="font-size:10.5px;font-weight:700;fill:#ffffff;">判定: NG (TP一致)</text>
   <text x="508" y="340" class="mono" style="font-size:10px;fill:#c7d2fe;">FAULT: Exposure(+25) + Defect(LED1_OFF) | Eval: NG (TP一致)</text>
 
   <!-- Bottom Grid: Frame History (7 columns) -->
