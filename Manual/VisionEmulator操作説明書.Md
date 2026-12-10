@@ -1,7 +1,8 @@
 ﻿# VisionEmulator 操作説明書 (User Operation Manual)
 
 👉 [← VisionEmulator 製品トップに戻る](../README.md)  
-👉 [← Apr マニュアル総合目次に戻る](../README.md)
+👉 [← Apr マニュアル総合目次に戻る](../README.md)  
+👉 [→ エラー挿入方法ガイド（場面別・拡張機能別）](./エラー挿入方法.md)
 
 ---
 
@@ -212,6 +213,9 @@
 * **ランダム発生 (確率 %)（`Random`）**: 撮像要求ごとに暗号学的乱数で指定確率（`1〜100%`、既定 `33%`）に応じて異常を注入します。
 * 設定内容は `channels.vemu.xml` へ自動永続化され、メイン一覧の「異常注入」列にも `ON (擬似欠陥オーバーレイ / 3回に1回)` や `ON (露出 +30 / ランダム 33%)` のように要約表示されます。
 
+> [!TIP]
+> **場面別・全 7 拡張機能別の具体的なエラー挿入レシピ** は、別冊ガイド [エラー挿入方法.md](./エラー挿入方法.md) を参照してください。
+
 ## 3.5 基本タブ④ `[シナリオ・トリガ]`（時系列シナリオ ＆ 外部トリガ API）
 
 ![基本タブ④ シナリオ・トリガ画面イメージ](./images/vision_emulator_tab_scenario.svg)
@@ -224,11 +228,11 @@
 
 `VisionEmulator` 本体は特定の Vision 機能拡張に依存せず、インストール済みの `VisionAnalysis.*.dll` のみを動的検出します。画面構成の複雑化を防ぐため、詳細設定ダイアログ（`VisionChannelConfigDialog`）下部フッタ左側の **「拡張機能タブ」選択ドロップダウン** で選択された **1 つの `[機能名] 拡張` タブのみ** を動的表示します（選択状態はチャネル設定へ保存）。
 
-| グループ | 対象 Vision アドオン個別マニュアル | 主な評価コマンド |
-| :---: | :--- | :--- |
-| **Read** | [Barcode](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Read/Barcode/Barcode取扱説明書.Md) / [7Seg](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Read/7Seg/7Seg取扱説明書.Md) / [Ocr](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Read/Ocr/Ocr取扱説明書.Md) | `Vis_ReadBarcode` / `Vis_Read7Seg` / `Vis_Ocr` |
-| **Inspect** | [Color](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Inspect/Color/Color取扱説明書.Md) / [Inspect](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Inspect/Inspect/Inspect取扱説明書.Md) / [Measure](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Inspect/Measure/Measure取扱説明書.Md) | `Vis_CheckColor` / `Vis_CheckPresence`・`Vis_DiffCheck` / `Vis_MeasureDim` |
-| **AI** | [AI](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/AI/AI/AI取扱説明書.Md) | `Vis_OnnxInfer` |
+| グループ | VisionEmulator 用 拡張別取説（初心者向け） | 対象 Vision アドオン個別マニュアル | 主な評価コマンド |
+| :---: | :--- | :--- | :--- |
+| **Read** | [Barcode](./VisionEmulator_Barcode取扱説明書.md) / [7Seg](./VisionEmulator_7Seg取扱説明書.md) / [Ocr](./VisionEmulator_Ocr取扱説明書.md) | [Barcode](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Read/Barcode/Barcode取扱説明書.Md) / [7Seg](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Read/7Seg/7Seg取扱説明書.Md) / [Ocr](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Read/Ocr/Ocr取扱説明書.Md) | `Vis_ReadBarcode` / `Vis_Read7Seg` / `Vis_Ocr` |
+| **Inspect** | [Color](./VisionEmulator_Color取扱説明書.md) / [Inspect](./VisionEmulator_Inspect取扱説明書.md) / [Measure](./VisionEmulator_Measure取扱説明書.md) | [Color](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Inspect/Color/Color取扱説明書.Md) / [Inspect](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Inspect/Inspect/Inspect取扱説明書.Md) / [Measure](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/Inspect/Measure/Measure取扱説明書.Md) | `Vis_CheckColor` / `Vis_CheckPresence`・`Vis_DiffCheck` / `Vis_MeasureDim` |
+| **AI** | [AI](./VisionEmulator_AI取扱説明書.md) | [AI](https://github.com/Monaca-App/VisionAddIn/blob/main/Manual/AI/AI/AI取扱説明書.Md) | `Vis_OnnxInfer` |
 
 ---
 

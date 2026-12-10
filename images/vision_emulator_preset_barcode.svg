@@ -1,0 +1,81 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" width="820" height="500" font-family="Meiryo, 'Yu Gothic UI', sans-serif">
+  <!-- ウィンドウ外枠 -->
+  <rect x="4" y="4" width="812" height="492" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- タイトルバー -->
+  <rect x="4" y="4" width="812" height="32" rx="8" fill="#ffffff"/>
+  <rect x="4" y="24" width="812" height="12" fill="#ffffff"/>
+  <rect x="14" y="11" width="18" height="18" rx="4" fill="#ea580c"/>
+  <text x="23" y="24" fill="#ffffff" font-size="8.5" font-weight="bold" text-anchor="middle">VEM</text>
+  <text x="40" y="25" fill="#0f172a" font-size="12" font-weight="bold">仮想カメラチャネル詳細設定 — Line1_QR_Cam</text>
+  <text x="794" y="25" fill="#64748b" font-size="14" text-anchor="middle">×</text>
+
+  <!-- 上部共通ヘッダ -->
+  <text x="18" y="60" fill="#334155" font-size="11.5">チャネル名:</text>
+  <rect x="92" y="44" width="210" height="24" rx="3" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="100" y="60" fill="#0f172a" font-size="11.5">Line1_QR_Cam</text>
+  <text x="322" y="60" fill="#334155" font-size="11.5">動作モード:</text>
+  <rect x="396" y="44" width="270" height="24" rx="3" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="404" y="60" fill="#0f172a" font-size="11.5">合成 HTTP MJPEG 配信 (SyntheticHttpMjpeg)</text>
+  <text x="652" y="60" fill="#64748b" font-size="11">▼</text>
+
+  <!-- タブバー -->
+  <rect x="14" y="80" width="154" height="28" rx="4" fill="#e2e8f0" stroke="#cbd5e1"/>
+  <text x="91" y="98" fill="#475569" font-size="11.5" font-weight="bold" text-anchor="middle">入力・出力ストリーム</text>
+  <rect x="170" y="80" width="184" height="28" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="262" y="98" fill="#1d4ed8" font-size="11.5" font-weight="bold" text-anchor="middle">合成プリセット・ワーク生成</text>
+  <rect x="356" y="80" width="156" height="28" rx="4" fill="#e2e8f0" stroke="#cbd5e1"/>
+  <text x="434" y="98" fill="#475569" font-size="11.5" text-anchor="middle">光学異常・欠陥注入</text>
+  <rect x="514" y="80" width="128" height="28" rx="4" fill="#e2e8f0" stroke="#cbd5e1"/>
+  <text x="578" y="98" fill="#475569" font-size="11.5" text-anchor="middle">シナリオ・トリガ</text>
+
+  <!-- タブ本体パネル -->
+  <rect x="14" y="107" width="792" height="338" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+
+  <!-- 左ペイン：設定項目 -->
+  <text x="28" y="132" fill="#334155" font-size="11.5" font-weight="bold">合成プリセット / 対象ソース:</text>
+  <rect x="28" y="140" width="330" height="26" rx="3" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="38" y="157" fill="#1e3a8a" font-size="11.5" font-weight="bold">バーコード・QR ラベル (BarcodeLabelWork)</text>
+
+  <text x="28" y="186" fill="#334155" font-size="11">初期ワーク値 / フォルダパス:</text>
+  <rect x="28" y="194" width="224" height="24" rx="3" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="36" y="210" fill="#0f172a" font-size="11" font-family="Consolas, monospace">LOT2026-$SEQ:0000$</text>
+  <rect x="260" y="194" width="98" height="24" rx="4" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="309" y="210" fill="#1d4ed8" font-size="11" font-weight="bold" text-anchor="middle">プレビュー更新</text>
+
+  <!-- パラメータグループ枠 -->
+  <rect x="28" y="232" width="330" height="196" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="40" y="224" width="180" height="16" fill="#f8fafc"/>
+  <text x="44" y="236" fill="#334155" font-size="10.5" font-weight="bold">プリセット詳細パラメータ</text>
+
+  <text x="44" y="268" fill="#334155" font-size="11">コード形式:</text>
+  <rect x="218" y="252" width="124" height="24" rx="3" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="226" y="268" fill="#0f172a" font-size="11">QR / CODE128</text>
+
+  <text x="44" y="308" fill="#334155" font-size="11">回転角 (deg):</text>
+  <rect x="218" y="292" width="124" height="24" rx="3" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="226" y="308" fill="#0f172a" font-size="11">0</text>
+
+  <text x="44" y="348" fill="#334155" font-size="11">スケール:</text>
+  <rect x="218" y="332" width="124" height="24" rx="3" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="226" y="348" fill="#0f172a" font-size="11">1.0</text>
+
+  <rect x="42" y="376" width="302" height="38" rx="5" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="52" y="399" fill="#065f46" font-size="10.5" font-weight="bold">💡 $SEQ:0000$ を使うと撮像ごとに連番コードを自動生成</text>
+
+  <!-- 右ペイン：リアルタイム合成プレビュー -->
+  <rect x="378" y="124" width="412" height="304" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="378" y="124" width="412" height="26" rx="6" fill="#1e293b"/>
+  <rect x="378" y="140" width="412" height="10" fill="#1e293b"/>
+  <text x="392" y="141" fill="#e2e8f0" font-size="10.5" font-weight="bold">リアルタイム合成ワークプレビュー（640 × 480）</text>
+  <circle cx="774" cy="137" r="4.5" fill="#22c55e"/>
+  <rect x="464" y="182" width="240" height="186" rx="8" fill="#ffffff"/><rect x="492" y="200" width="32" height="32" fill="none" stroke="#0f172a" stroke-width="5"/><rect x="502" y="210" width="12" height="12" fill="#0f172a"/><rect x="576" y="200" width="32" height="32" fill="none" stroke="#0f172a" stroke-width="5"/><rect x="586" y="210" width="12" height="12" fill="#0f172a"/><rect x="492" y="284" width="32" height="32" fill="none" stroke="#0f172a" stroke-width="5"/><rect x="502" y="294" width="12" height="12" fill="#0f172a"/><rect x="542" y="246" width="16" height="16" fill="#0f172a"/><rect x="568" y="256" width="20" height="20" fill="#0f172a"/><rect x="542" y="284" width="18" height="18" fill="#0f172a"/><rect x="586" y="290" width="22" height="22" fill="#0f172a"/><rect x="632" y="200" width="6" height="116" fill="#0f172a"/><rect x="644" y="200" width="4" height="116" fill="#0f172a"/><rect x="654" y="200" width="8" height="116" fill="#0f172a"/><rect x="668" y="200" width="4" height="116" fill="#0f172a"/><text x="584" y="352" fill="#0f172a" font-size="13" font-weight="bold" font-family="Consolas, monospace" text-anchor="middle">LOT2026-0001</text>
+
+  <!-- フッタ -->
+  <text x="20" y="474" fill="#334155" font-size="11">拡張機能タブ:</text>
+  <rect x="108" y="458" width="240" height="24" rx="3" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="116" y="474" fill="#1e3a8a" font-size="11">対象拡張タブを選択可能 ▼</text>
+  <rect x="596" y="456" width="98" height="28" rx="4" fill="#2563eb"/>
+  <text x="645" y="474" fill="#ffffff" font-size="11.5" font-weight="bold" text-anchor="middle">保存 (OK)</text>
+  <rect x="704" y="456" width="98" height="28" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="753" y="474" fill="#334155" font-size="11.5" text-anchor="middle">キャンセル</text>
+</svg>
