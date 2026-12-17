@@ -55,7 +55,7 @@
 
 ![Measure 拡張専用チューニングタブ](./images/vision_emulator_tab_measure.svg)
 
-| 設定項目 | 説明 | 初心者向けのおすすめ設定 |
+| 設定項目 | 説明 | 推奨デフォルト設定 |
 | :--- | :--- | :--- |
 | **オフライン精度評価対象に含める** | ベンチマーク画面で `VisionAnalysis.Measure.dll` を使った自動評価に含めるか（保存キー：`measure.BenchmarkEnabled`） | チェック **ON**（既定） |
 | **合格スコア閾値 (%)** | 良品（OK）と判定する最小評価スコア閾値（`0〜100`、保存キー：`measure.Threshold`） | まずは既定の **`80`** のままで OK |

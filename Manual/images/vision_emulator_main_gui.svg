@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 590" width="980" height="590">
   <defs>
     <style>
@@ -53,101 +53,113 @@
   <rect x="105" y="84" width="12" height="12" rx="1.5" fill="none" stroke="#dc2626" stroke-width="1.6"/>
   <line x1="103" y1="84" x2="119" y2="84" stroke="#dc2626" stroke-width="1.8"/>
   <line x1="134" y1="77" x2="134" y2="101" stroke="#cbd5e1"/>
-  <!-- 配信グループ: 全配信 / 全停止 -->
-  <rect x="142" y="74" width="30" height="30" rx="5" fill="#dcfce7" stroke="#22c55e"/>
-  <polygon points="151,82 165,89 151,96" fill="#16a34a"/>
-  <rect x="178" y="74" width="30" height="30" rx="5" fill="#fee2e2" stroke="#ef4444"/>
-  <rect x="187" y="83" width="12" height="12" rx="1.5" fill="#dc2626"/>
-  <line x1="216" y1="77" x2="216" y2="101" stroke="#cbd5e1"/>
-  <!-- 独立画面グループ: 映像比較モニター / 手動トリガ操作 / 精度ベンチマーク / 自動回帰パック -->
-  <rect x="224" y="74" width="30" height="30" rx="5" fill="#eef2ff" stroke="#4f46e5"/>
-  <path d="M230,92 L235,84 L240,93 L244,86 L248,90" fill="none" stroke="#4338ca" stroke-width="1.9" stroke-linecap="round"/>
-  <rect x="260" y="74" width="30" height="30" rx="5" fill="#f0fdf4" stroke="#16a34a"/>
-  <polygon points="276,81 269,89 275,89 272,97 281,88 276,88" fill="#f59e0b"/>
-  <rect x="296" y="74" width="30" height="30" rx="5" fill="#fefce8" stroke="#ca8a04"/>
-  <rect x="304" y="91" width="3.5" height="6" fill="#3b82f6"/>
-  <rect x="309.5" y="87" width="3.5" height="10" fill="#10b981"/>
-  <rect x="315" y="83" width="3.5" height="14" fill="#8b5cf6"/>
-  <rect x="332" y="74" width="30" height="30" rx="5" fill="#faf5ff" stroke="#9333ea"/>
-  <rect x="339" y="82" width="15" height="14" rx="1.5" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
-  <path d="M342,89 L345.5,92.5 L351,86" fill="none" stroke="#16a34a" stroke-width="1.7"/>
+  <!-- 配信グループ (D-8): 配信開始 ▼ 1トグルスプリット + URLコピー -->
+  <rect x="142" y="74" width="92" height="30" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+  <polygon points="150,82 162,89 150,96" fill="#16a34a"/>
+  <text x="166" y="93" class="f" style="font-size:10.5px;font-weight:700;fill:#15803d;">配信開始 ▼</text>
+  <rect x="240" y="74" width="76" height="30" rx="5" fill="#e0f2fe" stroke="#0284c7"/>
+  <text x="251" y="93" class="f" style="font-size:10.5px;font-weight:700;fill:#0369a1;">URL コピー</text>
+  <line x1="324" y1="77" x2="324" y2="101" stroke="#cbd5e1"/>
+  <!-- 独立画面グループ: 映像比較モニター / 手動トリガ操作 / 検証・回帰ツール (D-7 統合1ボタン) -->
+  <rect x="332" y="74" width="30" height="30" rx="5" fill="#eef2ff" stroke="#4f46e5"/>
+  <path d="M338,92 L343,84 L348,93 L352,86 L356,90" fill="none" stroke="#4338ca" stroke-width="1.9" stroke-linecap="round"/>
+  <rect x="368" y="74" width="30" height="30" rx="5" fill="#f0fdf4" stroke="#16a34a"/>
+  <polygon points="384,81 377,89 383,89 380,97 389,88 384,88" fill="#f59e0b"/>
+  <rect x="404" y="74" width="112" height="30" rx="5" fill="#faf5ff" stroke="#9333ea" stroke-width="1.2"/>
+  <rect x="411" y="83" width="12" height="12" rx="1.5" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
+  <path d="M414,89 L417,92 L421,86" fill="none" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="428" y="93" class="f" style="font-size:10px;font-weight:700;fill:#6b21a8;">検証・回帰ツール</text>
   <!-- ツールポップアップ案内 -->
-  <rect x="374" y="78" width="290" height="22" rx="4" fill="#fffbeb" stroke="#fcd34d"/>
-  <text x="382" y="93" class="f" style="font-size:10px;fill:#92400e;">32×32 立体アイコン専用（ホバーでツールポップアップ）</text>
+  <rect x="526" y="78" width="424" height="22" rx="4" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="534" y="93" class="f" style="font-size:10px;fill:#92400e;">D-8: 配信開始▼（全開始/停止） ／ URLコピー ／ D-7: 検証・回帰1ボタン統合</text>
+
+  <!-- ワンクリック異常テストバー -->
+  <rect x="15" y="109" width="950" height="30" fill="#fff7ed"/>
+  <line x1="14" y1="139" x2="966" y2="139" stroke="#fed7aa"/>
+  <text x="26" y="128" class="f" style="font-size:11px;font-weight:700;fill:#9a3412;">ワンクリック異常テスト [Line1_LED_Cam]:</text>
+  <rect x="262" y="114" width="66" height="20" rx="4" fill="#ffffff" stroke="#16a34a"/>
+  <text x="275" y="128" class="f" style="font-size:10px;font-weight:700;fill:#15803d;">✓ 正常</text>
+  <rect x="334" y="114" width="108" height="20" rx="4" fill="#ea580c"/>
+  <text x="344" y="128" class="f" style="font-size:10px;font-weight:700;fill:#ffffff;">⚠ 欠陥注入 ON</text>
+  <text x="456" y="128" class="f" style="font-size:10.5px;fill:#7c2d12;">パターン:</text>
+  <rect x="510" y="114" width="170" height="20" rx="3" fill="#ffffff" stroke="#fdba74"/>
+  <text x="518" y="128" class="f" style="font-size:10px;fill:#0f172a;">擬似欠陥オーバーレイ</text>
+  <text x="668" y="128" class="f muted">▾</text>
+  <text x="692" y="128" class="f" style="font-size:10px;fill:#9a3412;">配信を止めずに良品⇄不良品を即時切替</text>
 
   <!-- Grid -->
-  <rect x="24" y="118" width="932" height="416" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
-  <rect x="25" y="119" width="930" height="28" rx="5" fill="#f1f5f9"/>
-  <line x1="24" y1="147" x2="956" y2="147" stroke="#cbd5e1"/>
-  <text x="34" y="137" class="f th">有効</text>
-  <text x="70" y="137" class="f th">状態</text>
-  <text x="148" y="137" class="f th">チャネル名</text>
-  <text x="278" y="137" class="f th">動作モード</text>
-  <text x="396" y="137" class="f th">入力ソース</text>
-  <text x="532" y="137" class="f th">出力先 (Endpoint)</text>
-  <text x="678" y="137" class="f th">解像度 / FPS</text>
-  <text x="790" y="137" class="f th">異常注入</text>
-  <text x="886" y="137" class="f th">配信数</text>
+  <rect x="24" y="148" width="932" height="386" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="25" y="149" width="930" height="28" rx="5" fill="#f1f5f9"/>
+  <line x1="24" y1="177" x2="956" y2="177" stroke="#cbd5e1"/>
+  <text x="34" y="167" class="f th">有効</text>
+  <text x="70" y="167" class="f th">状態</text>
+  <text x="148" y="167" class="f th">チャネル名</text>
+  <text x="278" y="167" class="f th">動作モード</text>
+  <text x="396" y="167" class="f th">入力ソース</text>
+  <text x="532" y="167" class="f th">出力先 (Endpoint)</text>
+  <text x="678" y="167" class="f th">解像度 / FPS</text>
+  <text x="790" y="167" class="f th">異常注入</text>
+  <text x="886" y="167" class="f th">配信数</text>
 
   <!-- Row 1 -->
-  <rect x="25" y="148" width="930" height="36" fill="#eef2ff"/>
-  <line x1="24" y1="184" x2="956" y2="184" stroke="#e2e8f0"/>
-  <rect x="40" y="159" width="13" height="13" rx="2" fill="#4f46e5"/>
-  <text x="43" y="170" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
-  <rect x="66" y="156" width="66" height="20" rx="10" fill="#dcfce7" stroke="#22c55e"/>
-  <text x="77" y="170" class="f" style="font-size:10px;font-weight:700;fill:#15803d;">● 配信中</text>
-  <text x="148" y="170" class="mono td" style="font-weight:700;">Line1_LED_Cam</text>
-  <text x="278" y="170" class="f td">合成ワーク配信</text>
-  <text x="396" y="170" class="mono td">Synthetic(LED)</text>
-  <text x="532" y="170" class="mono td">HTTP :18080/mjpeg</text>
-  <text x="678" y="170" class="mono td">1280x720@15</text>
-  <rect x="786" y="156" width="84" height="20" rx="4" fill="#ffedd5" stroke="#f97316"/>
-  <text x="792" y="170" class="f" style="font-size:10px;font-weight:700;fill:#c2410c;">露出±20%/欠陥</text>
-  <text x="886" y="170" class="mono td">4,520</text>
+  <rect x="25" y="178" width="930" height="36" fill="#eef2ff"/>
+  <line x1="24" y1="214" x2="956" y2="214" stroke="#e2e8f0"/>
+  <rect x="40" y="189" width="13" height="13" rx="2" fill="#4f46e5"/>
+  <text x="43" y="200" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
+  <rect x="66" y="186" width="66" height="20" rx="10" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="77" y="200" class="f" style="font-size:10px;font-weight:700;fill:#15803d;">● 配信中</text>
+  <text x="148" y="200" class="mono td" style="font-weight:700;">Line1_LED_Cam</text>
+  <text x="278" y="200" class="f td">合成ワーク配信</text>
+  <text x="396" y="200" class="mono td">Synthetic(LED)</text>
+  <text x="532" y="200" class="mono td">HTTP :18080/mjpeg</text>
+  <text x="678" y="200" class="mono td">1280x720@15</text>
+  <rect x="786" y="186" width="84" height="20" rx="4" fill="#ffedd5" stroke="#f97316"/>
+  <text x="792" y="200" class="f" style="font-size:10px;font-weight:700;fill:#c2410c;">露出±20%/欠陥</text>
+  <text x="886" y="200" class="mono td">4,520</text>
 
   <!-- Row 2 -->
-  <rect x="25" y="185" width="930" height="36" fill="#ffffff"/>
-  <line x1="24" y1="221" x2="956" y2="221" stroke="#e2e8f0"/>
-  <rect x="40" y="196" width="13" height="13" rx="2" fill="#4f46e5"/>
-  <text x="43" y="207" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
-  <rect x="66" y="193" width="66" height="20" rx="10" fill="#dbeafe" stroke="#3b82f6"/>
-  <text x="72" y="207" class="f" style="font-size:10px;font-weight:700;fill:#1d4ed8;">◎ トリガ待</text>
-  <text x="148" y="207" class="mono td" style="font-weight:700;">PCB_Inspect_1</text>
-  <text x="278" y="207" class="f td">トリガステップ</text>
-  <text x="396" y="207" class="mono td">Synthetic(PCB)</text>
-  <text x="532" y="207" class="mono td">Folder (out\cam1)</text>
-  <text x="678" y="207" class="mono td">1920x1080(Trg)</text>
-  <text x="790" y="207" class="f td" style="fill:#c2410c;font-weight:600;">シナリオ駆動</text>
-  <text x="886" y="207" class="mono td">128</text>
+  <rect x="25" y="215" width="930" height="36" fill="#ffffff"/>
+  <line x1="24" y1="251" x2="956" y2="251" stroke="#e2e8f0"/>
+  <rect x="40" y="226" width="13" height="13" rx="2" fill="#4f46e5"/>
+  <text x="43" y="237" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
+  <rect x="66" y="223" width="66" height="20" rx="10" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="72" y="237" class="f" style="font-size:10px;font-weight:700;fill:#1d4ed8;">◎ トリガ待</text>
+  <text x="148" y="237" class="mono td" style="font-weight:700;">PCB_Inspect_1</text>
+  <text x="278" y="237" class="f td">トリガステップ</text>
+  <text x="396" y="237" class="mono td">Synthetic(PCB)</text>
+  <text x="532" y="237" class="mono td">Folder (out\cam1)</text>
+  <text x="678" y="237" class="mono td">1920x1080(Trg)</text>
+  <text x="790" y="237" class="f td" style="fill:#c2410c;font-weight:600;">シナリオ駆動</text>
+  <text x="886" y="237" class="mono td">128</text>
 
   <!-- Row 3 -->
-  <rect x="25" y="222" width="930" height="36" fill="#f8fafc"/>
-  <line x1="24" y1="258" x2="956" y2="258" stroke="#e2e8f0"/>
-  <rect x="40" y="233" width="13" height="13" rx="2" fill="#4f46e5"/>
-  <text x="43" y="244" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
-  <rect x="66" y="230" width="66" height="20" rx="10" fill="#dcfce7" stroke="#22c55e"/>
-  <text x="77" y="244" class="f" style="font-size:10px;font-weight:700;fill:#15803d;">● 配信中</text>
-  <text x="148" y="244" class="mono td" style="font-weight:700;">Meter_7Seg_Sim</text>
-  <text x="278" y="244" class="f td">NamedPipe配信</text>
-  <text x="396" y="244" class="mono td">Synthetic(7Seg)</text>
-  <text x="532" y="244" class="mono td">Pipe :VisionEmu_7S</text>
-  <text x="678" y="244" class="mono td">640x480@10</text>
-  <text x="790" y="244" class="f muted">OFF</text>
-  <text x="886" y="244" class="mono td">2,140</text>
+  <rect x="25" y="252" width="930" height="36" fill="#f8fafc"/>
+  <line x1="24" y1="288" x2="956" y2="288" stroke="#e2e8f0"/>
+  <rect x="40" y="263" width="13" height="13" rx="2" fill="#4f46e5"/>
+  <text x="43" y="274" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
+  <rect x="66" y="260" width="66" height="20" rx="10" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="77" y="274" class="f" style="font-size:10px;font-weight:700;fill:#15803d;">● 配信中</text>
+  <text x="148" y="274" class="mono td" style="font-weight:700;">Meter_7Seg_Sim</text>
+  <text x="278" y="274" class="f td">NamedPipe配信</text>
+  <text x="396" y="274" class="mono td">Synthetic(7Seg)</text>
+  <text x="532" y="274" class="mono td">Pipe :VisionEmu_7S</text>
+  <text x="678" y="274" class="mono td">640x480@10</text>
+  <text x="790" y="274" class="f muted">OFF</text>
+  <text x="886" y="274" class="mono td">2,140</text>
 
   <!-- Row 4 -->
-  <rect x="25" y="259" width="930" height="36" fill="#ffffff"/>
-  <line x1="24" y1="295" x2="956" y2="295" stroke="#e2e8f0"/>
-  <rect x="40" y="270" width="13" height="13" rx="2" fill="#ffffff" stroke="#94a3b8"/>
-  <rect x="66" y="267" width="66" height="20" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
-  <text x="84" y="281" class="f" style="font-size:10px;font-weight:600;fill:#64748b;">停止</text>
-  <text x="148" y="281" class="mono muted">UVC_FaultProxy</text>
-  <text x="278" y="281" class="f muted">実機カメラ中継</text>
-  <text x="396" y="281" class="mono muted">UVC (Device #0)</text>
-  <text x="532" y="281" class="mono muted">HTTP :18082/mjpeg</text>
-  <text x="678" y="281" class="mono muted">1280x720@30</text>
-  <text x="790" y="281" class="f muted">ぼけ / ノイズ</text>
-  <text x="886" y="281" class="mono muted">0</text>
+  <rect x="25" y="289" width="930" height="36" fill="#ffffff"/>
+  <line x1="24" y1="325" x2="956" y2="325" stroke="#e2e8f0"/>
+  <rect x="40" y="300" width="13" height="13" rx="2" fill="#ffffff" stroke="#94a3b8"/>
+  <rect x="66" y="297" width="66" height="20" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="84" y="311" class="f" style="font-size:10px;font-weight:600;fill:#64748b;">停止</text>
+  <text x="148" y="311" class="mono muted">UVC_FaultProxy</text>
+  <text x="278" y="311" class="f muted">実機カメラ中継</text>
+  <text x="396" y="311" class="mono muted">UVC (Device #0)</text>
+  <text x="532" y="311" class="mono muted">HTTP :18082/mjpeg</text>
+  <text x="678" y="311" class="mono muted">1280x720@30</text>
+  <text x="790" y="311" class="f muted">ぼけ / ノイズ</text>
+  <text x="886" y="311" class="mono muted">0</text>
 
   <!-- Status Bar -->
   <rect x="15" y="544" width="950" height="33" rx="4" fill="#f1f5f9"/>

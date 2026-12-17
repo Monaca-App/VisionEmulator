@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .h1 { font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .h2 { font-size: 13px; font-weight: 700; fill: #ffffff; }
+      .lbl { font-size: 11px; fill: #334155; }
+      .bold { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+      .badge { font-size: 10px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="360" fill="#f8fafc" rx="8"/>
+  <text x="480" y="28" text-anchor="middle" class="f h1">VisionEmulator（模擬する側）と VisionAddIn（検査する側）の明確な役割分離</text>
+
+  <!-- Left Card: VisionEmulator -->
+  <rect x="24" y="46" width="380" height="292" rx="8" fill="#ffffff" stroke="#f59e0b" stroke-width="2" filter="url(#sh)"/>
+  <path d="M32,46 H396 A8,8 0 0 1 404,54 V84 H24 V54 A8,8 0 0 1 32,46 Z" fill="#d97706"/>
+  <text x="40" y="70" class="f h2">VisionEmulator（カメラ・ワークを模擬する側）</text>
+
+  <rect x="40" y="96" width="348" height="72" rx="6" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="52" y="114" class="f bold" style="fill:#92400e;">① 良品・不良品ワークの合成生成（拡張別）</text>
+  <text x="52" y="132" class="f lbl">• LED / 7Seg / Barcode / 基板 / OCR 銘板 / AI キズ</text>
+  <text x="52" y="150" class="f lbl">• 拡張タブは「テスト用不良ワーク生成」に専念</text>
+
+  <rect x="40" y="178" width="348" height="72" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="52" y="196" class="f bold" style="fill:#b91c1c;">② ワンクリック光学異常・欠陥注入</text>
+  <text x="52" y="214" class="f lbl">• ピンボケ / 白飛び / 暗所ノイズ / LED消灯 / 部品欠品</text>
+  <text x="52" y="232" class="f lbl">• 配信を止めずに「正常 ⇄ 不良」を即切替</text>
+
+  <rect x="40" y="260" width="348" height="64" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="52" y="278" class="f bold">③ 仮想カメラ映像配信 ＆ URL 自動共有</text>
+  <text x="52" y="296" class="f lbl">• HTTP MJPEG / フォルダ / パイプ / トリガ同期</text>
+  <text x="52" y="313" class="f lbl" style="fill:#dc2626;font-weight:600;">✕ 検査しきい値・合否判定ロジックは持たない</text>
+
+  <!-- Center Arrows -->
+  <line x1="406" y1="150" x2="550" y2="150" stroke="#d97706" stroke-width="3" marker-end="url(#arrAmber)"/>
+  <rect x="418" y="114" width="124" height="30" rx="5" fill="#fffbeb" stroke="#f59e0b"/>
+  <text x="480" y="128" text-anchor="middle" class="f bold" style="font-size:10px;fill:#92400e;">模擬映像ストリーム</text>
+  <text x="480" y="140" text-anchor="middle" class="mono" style="font-size:9px;fill:#b45309;">URL自動検出(手入力0)</text>
+
+  <line x1="552" y1="242" x2="408" y2="242" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="5,3" marker-end="url(#arrBlue)"/>
+  <rect x="418" y="250" width="124" height="32" rx="5" fill="#e0f2fe" stroke="#0284c7"/>
+  <text x="480" y="264" text-anchor="middle" class="f bold" style="font-size:10px;fill:#0369a1;">ROI 枠の相互表示</text>
+  <text x="480" y="276" text-anchor="middle" class="mono" style="font-size:9px;fill:#0369a1;">Desktop\Monaca\Vision</text>
+
+  <!-- Right Card: VisionAddIn -->
+  <rect x="556" y="46" width="380" height="292" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="2" filter="url(#sh)"/>
+  <path d="M564,46 H928 A8,8 0 0 1 936,54 V84 H556 V54 A8,8 0 0 1 564,46 Z" fill="#0284c7"/>
+  <text x="572" y="70" class="f h2">VisionAddIn（本物の検査・判定を行う側）</text>
+
+  <rect x="572" y="96" width="348" height="72" rx="6" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="584" y="114" class="f bold" style="fill:#0369a1;">① カメラ接続・光学ロック・ROI ドラッグ管理</text>
+  <text x="584" y="132" class="f lbl">• 実機カメラ / VisionEmulator 自動検出でワンクリック接続</text>
+  <text x="584" y="150" class="f lbl">• メイン画面ドラッグ ROI 登録＋カメラプロファイル XML 保存</text>
+
+  <rect x="572" y="178" width="348" height="72" rx="6" fill="#eef2ff" stroke="#a5b4fc"/>
+  <text x="584" y="196" class="f bold" style="fill:#3730a3;">② 全 7 拡張のしきい値調整 ＆ その場で試し判定</text>
+  <text x="584" y="214" class="f lbl">• 全 7 拡張併用可 (Color・Inspect・Measure・7Seg・Barcode・Ocr・AI)</text>
+  <text x="584" y="232" class="f lbl">• 1回試し判定 ➔ 「Excelコマンドコピー」で手打ちミスゼロ</text>
+
+  <rect x="572" y="260" width="348" height="64" rx="6" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="584" y="278" class="f bold" style="fill:#065f46;">③ 本検査実行・NG 理由ガイド・Excel 成績書出力</text>
+  <text x="584" y="296" class="f lbl">• 平易な NG 原因表示＋エビデンス画像自動保全</text>
+  <text x="584" y="313" class="f lbl">• エミュレータ検証済みプロファイルをそのまま実機へ移行</text>
+</svg>

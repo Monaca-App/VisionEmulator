@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .title { font-size: 13px; font-weight: 700; fill: #0f172a; }
+      .sec { font-size: 12px; font-weight: 700; fill: #1e293b; }
+      .lbl { font-size: 11px; fill: #334155; }
+      .val { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .tag { font-size: 10px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="520" fill="#eef2f6"/>
+  <rect x="16" y="14" width="928" height="492" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#sh)"/>
+
+  <!-- Title Bar -->
+  <path d="M24,14 H936 A8,8 0 0 1 944,22 V44 H16 V22 A8,8 0 0 1 24,14 Z" fill="#fef3c7"/>
+  <line x1="16" y1="44" x2="944" y2="44" stroke="#f59e0b"/>
+  <text x="32" y="33" class="f title">VisionEmulator 改善イメージ — 模擬ワーク・不良注入に特化（URLコピー・1クリック異常切替・自動プレビュー）</text>
+
+  <!-- Unified Top Bar: Exclusive (AI) / Combined (6) Work Generation -->
+  <rect x="17" y="45" width="926" height="42" fill="#fffbeb"/>
+  <line x1="16" y1="87" x2="944" y2="87" stroke="#fcd34d"/>
+  <text x="30" y="70" class="f val" style="fill:#92400e;">模擬ワーク拡張:</text>
+  <rect x="134" y="56" width="128" height="22" rx="4" fill="#ffffff" stroke="#7c3aed"/>
+  <text x="198" y="71" text-anchor="middle" class="f lbl">☐ AIキズ模擬 (併用可)</text>
+  <rect x="272" y="56" width="520" height="22" rx="4" fill="#ffffff" stroke="#0284c7"/>
+  <text x="284" y="71" class="f val" style="fill:#0369a1;">[併用] ☑ LED  ☑ 7Seg  ☐ Barcode  ☐ 基板欠品  ☐ 寸法  ☐ OCR銘板</text>
+  <text x="804" y="71" class="f" style="font-size:10px;fill:#b45309;font-weight:600;">※ AddInとUI統一</text>
+
+  <!-- Main 1-Click Fault Injection Bar -->
+  <rect x="28" y="98" width="904" height="44" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="42" y="124" class="f sec">ワンクリック操作バー:</text>
+  <rect x="184" y="106" width="118" height="28" rx="5" fill="#16a34a"/>
+  <text x="243" y="124" text-anchor="middle" class="f tag">▶ 配信中 ▼ (D-8)</text>
+  <rect x="310" y="106" width="136" height="28" rx="5" fill="#0284c7"/>
+  <text x="378" y="124" text-anchor="middle" class="f tag">📋 配信 URL コピー</text>
+  <rect x="454" y="106" width="150" height="28" rx="5" fill="#dc2626"/>
+  <text x="529" y="124" text-anchor="middle" class="f tag">⚡ 不良ワーク注入 ON</text>
+  <rect x="612" y="106" width="308" height="28" rx="5" fill="#fff7ed" stroke="#fb923c"/>
+  <text x="766" y="124" text-anchor="middle" class="f val" style="font-size:10.5px;fill:#9a3412;">よくある不良: [ピンボケ] [白飛び] [LED消灯] [部品欠品]</text>
+
+  <!-- Left: Auto-Preview Split (Normal vs Fault) -->
+  <rect x="28" y="154" width="540" height="314" rx="6" fill="#0f172a" stroke="#334155"/>
+  <text x="44" y="176" class="f tag">リアルタイム自動プレビュー（「プレビュー更新」ボタン押下不要）</text>
+
+  <!-- Normal frame -->
+  <rect x="44" y="188" width="246" height="224" rx="5" fill="#14532d" stroke="#22c55e"/>
+  <text x="54" y="206" class="f tag" style="fill:#bbf7d0;">良品ワーク (正常)</text>
+  <circle cx="116" cy="296" r="24" fill="#22c55e"/>
+  <circle cx="196" cy="296" r="24" fill="#22c55e"/>
+  <rect x="92" y="344" width="132" height="38" rx="4" fill="#020617"/>
+  <text x="158" y="370" text-anchor="middle" class="mono" style="font-size:20px;fill:#38bdf8;font-weight:700;">12.34</text>
+
+  <!-- Fault frame with VisionAddIn ROI overlay -->
+  <rect x="306" y="188" width="246" height="224" rx="5" fill="#1e293b" stroke="#ef4444" stroke-width="1.8"/>
+  <text x="316" y="206" class="f tag" style="fill:#fecaca;">配信フレーム (LED1消灯 + ピンボケ注入)</text>
+  <circle cx="378" cy="296" r="24" fill="#334155" stroke="#64748b"/>
+  <circle cx="458" cy="296" r="24" fill="#4ade80" fill-opacity="0.7"/>
+  <rect x="344" y="262" width="68" height="68" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4,2"/>
+  <text x="378" y="256" text-anchor="middle" class="f" style="font-size:9.5px;fill:#7dd3fc;">AddIn ROI重ね表示</text>
+  <rect x="354" y="344" width="132" height="38" rx="4" fill="#020617"/>
+  <text x="420" y="370" text-anchor="middle" class="mono" style="font-size:20px;fill:#7dd3fc;opacity:0.65;">12.34</text>
+
+  <text x="44" y="446" class="mono" style="font-size:10px;fill:#93c5fd;">配信中: http://127.0.0.1:18101/snapshot.png  (VisionAddIn 側へ自動通知済み)</text>
+
+  <!-- Right: 2-Stage Simulation Parameters (Basic Defaults + Expert Collapsible) -->
+  <rect x="582" y="154" width="350" height="314" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="596" y="176" class="f sec">① かんたん模擬設定（基本・推奨デフォルト）</text>
+  <line x1="582" y1="184" x2="932" y2="184" stroke="#e2e8f0"/>
+
+  <text x="596" y="208" class="f lbl">ワーク種別:</text>
+  <rect x="708" y="193" width="208" height="22" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="718" y="208" class="f val">LED 2個 + 7Seg (既定プリセット)</text>
+
+  <text x="596" y="238" class="f lbl">注入する不良:</text>
+  <rect x="708" y="223" width="208" height="22" rx="4" fill="#fef2f2" stroke="#f87171"/>
+  <text x="718" y="238" class="f val" style="fill:#b91c1c;">LED1 消灯 + ピンボケ(弱)  ▼</text>
+
+  <!-- Stage 2: Collapsible Expert Settings -->
+  <rect x="594" y="256" width="324" height="104" rx="5" fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="4,2"/>
+  <text x="606" y="274" class="f val" style="font-size:10.5px;fill:#4338ca;">▶ ② 詳細設定（展開で微調整）</text>
+  <text x="606" y="294" class="f" style="font-size:9.8px;fill:#334155;">• ブラー半径: 3 px  /  モーション角: 0°</text>
+  <text x="606" y="312" class="f" style="font-size:9.8px;fill:#334155;">• 露出オフセット: +20  /  ノイズ強度: 5%</text>
+  <text x="606" y="330" class="f" style="font-size:9.8px;fill:#334155;">• 発生周期: 毎フレーム / ランダム確率: 100%</text>
+  <text x="606" y="348" class="f" style="font-size:9.8px;fill:#334155;">• ステップシナリオ条件 / トリガ応答遅延 (ms)</text>
+
+  <rect x="594" y="370" width="324" height="86" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="608" y="390" class="f val" style="fill:#1d4ed8;">✓ 責務分離 × 2 段階構成（D-6）</text>
+  <text x="608" y="410" class="f lbl">• 検査しきい値・合否判定は VisionAddIn 側へ一元化</text>
+  <text x="608" y="428" class="f lbl">• 基本設定のプリセット選択だけで即運用、必要に応じて詳細設定を展開</text>
+  <text x="608" y="446" class="f lbl">• 変更はすべてリアルタイムに左プレビューへ反映</text>
+
+  <!-- Status Bar -->
+  <path d="M16,478 H944 V498 A8,8 0 0 1 936,506 H24 A8,8 0 0 1 16,498 Z" fill="#f1f5f9"/>
+  <line x1="16" y1="478" x2="944" y2="478" stroke="#cbd5e1"/>
+  <text x="28" y="496" class="f lbl">稼働チャネル: 1 / 1  |  累計フレーム: 1,240  |  異常注入: ON (LED1消灯 + ピンボケ 3px)</text>
+</svg>
