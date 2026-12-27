@@ -21,7 +21,7 @@ Excel 外観検査アドイン **[VisionAddIn](https://github.com/Monaca-App/Vis
 
 > [!NOTE]
 > **詳細マニュアルのご案内**  
-> 本ツールは全 7 配信／評価モード・全 6 画面 GUI・フル機能 CLI に対応しています。詳細操作・合成ワーク生成・光学異常注入・混同行列ベンチマーク・CLI 実行手順については **[VisionEmulator 操作説明書](./Manual/VisionEmulator操作説明書.Md)** 、内部仕様の詳細は **VisionEmulator設計仕様書.Md** をご参照ください。
+> 本ツールは全 7 配信／評価モード・全 6 画面 GUI・フル機能 CLI に対応しています。詳細操作・合成ワーク生成・光学異常注入・混同行列ベンチマーク・CLI 実行手順については **[VisionEmulator 操作説明書](./Manual/VisionEmulator操作説明書.Md)** をご参照ください。
 
 > [!IMPORTANT]
 > ### 💡 本製品最大の設計思想・特長
